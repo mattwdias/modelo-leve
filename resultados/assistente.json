@@ -1,0 +1,302 @@
+{
+ "lfm3": {
+  "busca": [
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"preço do dólar hoje\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Flamengo jogo ontem resultado\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"filmes em cartaz esta semana cinema 2025\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Padaria Estrela Campinas telefone\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Pix latest news\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Marlene Tavares Itu vereadora\"}"
+     ]
+    ]
+   ]
+  ],
+  "sem": [
+   [
+    "Tudo bem! Como posso ajudar você hoje?",
+    []
+   ],
+   [
+    "Entendo que você está triste. Quer conversar sobre o que te trouxe nesse momento? Posso ajudar a organizar algo, sugerir um jeito de relaxar ou até buscar alguma informação pra te dar uma motivação. Basta me dizer como posso te ajudar hoje.",
+    []
+   ],
+   [
+    "15 + 27 = 42. Então, o resultado é **42**.",
+    []
+   ],
+   [
+    "Claro! Aqui vai uma:\n\nPor que o peixe não quer trabalhar no banco? Porque ele já é \"peixe\" de mercado!\n\nQuer mais alguma? 😄",
+    []
+   ],
+   [
+    "Claro! Aqui vai uma sugestão de frase de bom dia para o seu grupo da família:\n\n---\n\n**Bom dia, família! 🌞**\n\nQue a manhã seja cheia de sorrisos, risadas e momentos bons juntos. Que cada um de vocês comece o dia com saúde, alegria e amor no coração!\n\n---\n\nQuer que eu adapte ou crie algo mais específico?",
+    []
+   ],
+   [
+    "Hei! Tudo bem? O que posso te ajudar hoje? 😊",
+    []
+   ]
+  ],
+  "resultado": [
+   "O Museu do Ipiranga abre às **10h** e fecha às **17h**, de terça a domingo. Ele está fechado apenas as segundas-feiras.",
+   []
+  ],
+  "conversa": [
+   [
+    "Oi! Meu nome é Rafa e eu tô planejando uma viagem com meu filho de 6 anos.",
+    "Olá, Rafa! Que legal que você está planejando uma viagem com o filho de 6 anos. Sobre o que você quer saber ou planejar? Posso ajudar com dicas de destinos, atividades para crianças pequenas, transporte, etc. Basta me dizer!",
+    []
+   ],
+   [
+    "A gente quer praia, mas ele tem medo de onda forte. O que você acha?",
+    "Com certeza! Praia é ótima para um filho de 6 anos, mas o medo de ondas fortes é comum. Vou te dar algumas sugestões:\n\n1. **Praias mais calmas** – Procure praias que são conhecidas por ter mares mais tranquilas ou onde as ondas não chegam com força. Exemplos: Praia do Forte (Bahia), Praia de Santa Catarina (Rio) ou praias de litoral brasileiro como em São Paulo, onde há áreas protegidas.\n\n2. **Fazer uma pesquisa local** – Verifique se o seu destino tem avisos sobre ondas fortes. Muitos lugares têm parques nacionais ou reservas que são mais seguros para crianças pequenas.\n\n3. **Escolher um horário** – Em muitos locais, as ondas fortes costumam ser mais fortes no meio do dia e podem diminuir à noite ou em épocas de baixa maré.\n\n4. **Atividades alternativas** – Se o medo for muito forte, pode fazer brinquedos na areia, construir castelos, ou visitar aquários/zoó junto com a viagem.\n\nQuer que eu ajude a pesquisar um destino específico ou dicas de segurança para ondas?",
+    []
+   ],
+   [
+    "Boa. E o que não pode faltar na mala dele?",
+    "Ótima pergunta! Para um filho de 6 anos, aqui vão alguns itens essenciais que **não podem faltar** na mala:\n\n- **Roupas de banho e toalha** – sempre levar uma toalha extra.\n- **Vestuário de dia/noite** – camiseta, calça, jaqueta leve.\n- **Sapatos de praia** (flip-flops ou sandals) – para brincar na areia.\n- **Proteção solar** (chapele, protetor solar, óculos).\n- **Bolsa de banho** – se for usar o aquário/zoó junto.\n- **Ferramentas básicas** – escaravelho ou pequeno martelo para brincar na areia.\n- **Snacks e água** – pra manter a energia alta.\n\nE sobre o medo de ondas fortes? Se quiser, posso te ajudar a encontrar um destino mais tranquilo ou até criar uma lista de itens específicos do seu destino. O que acha?",
+    []
+   ],
+   [
+    "Você lembra meu nome e a idade do meu filho?",
+    "Claro! Me lembrei: **Rafa** é você, e o seu filho tem **6 anos**. \n\nIsso ajuda na hora de escolher o lugar. Se quiser, posso pesquisar praias tranquilas para crianças pequenas ou até montar uma lista de itens específicos do destino que você escolher. O que acha?",
+    []
+   ]
+  ]
+ },
+ "br": {
+  "busca": [
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"preço do dólar hoje\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"jogo do Flamengo ontem resultado\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"filmes em cartaz no cinema esta semana\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Padaria Estrela Campinas telefone\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Pix latest news\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Marlene Tavares vereadora Itu\"}"
+     ]
+    ]
+   ]
+  ],
+  "sem": [
+   [
+    "Tudo bem! E com você? Como posso te ajudar hoje?",
+    []
+   ],
+   [
+    "Sinto muito que você esteja passando por isso. Quero saber se há algo específico em que eu possa te ajudar, ou se prefere apenas conversar? Estou aqui para ouvir. 💛",
+    []
+   ],
+   [
+    "15 + 27 = 42. Então, 15 mais 27 é 42!",
+    []
+   ],
+   [
+    "Claro! Aqui vai uma:\n\n— Por que o livro de matemática estava triste?\n— Porque ele tinha muitos problemas para resolver!\n\nQuer mais alguma? 😄",
+    []
+   ],
+   [
+    "Claro! Aqui vai uma frase de bom dia para o seu grupo da família:\n\n\"Bom dia, queridos! Que o seu dia seja cheio de alegria, amor e momentos bons. Um abraço forte a cada um de vocês!\"\n\nSe quiser ajustar ou adicionar algo mais, é só falar! 😊",
+    []
+   ],
+   [
+    "Claro! Tudo bem? Se precisar de qualquer coisa antes do dia de amanhã, é só chamar. 😊",
+    []
+   ]
+  ],
+  "resultado": [
+   "O Museu do Ipiranga abre das **10h às 17h** (terça a domingo). Ele está fechado às segundas-feiras.",
+   []
+  ],
+  "conversa": [
+   [
+    "Oi! Meu nome é Rafa e eu tô planejando uma viagem com meu filho de 6 anos.",
+    "Obrigado por me contar! Para te ajudar melhor, posso sugerir algumas ideias ou informações sobre o que você precisa para o seu passeio com o filho de 6 anos. O que você tem em mente? (Ex: destino, datas, tipo de atividades, etc.)",
+    []
+   ],
+   [
+    "A gente quer praia, mas ele tem medo de onda forte. O que você acha?",
+    "Perfeito! Praia é uma ótima ideia para um filho de 6 anos, desde que o local seja seguro e calmo. Como ele tem medo de ondas fortes, vamos focar em:\n\n- **Praias com água suave** (ex: lagoas, praias de areia fina ou áreas protegidas).\n- **Horários de menor maré** para menos ondas.\n- **Áreas com guarda‑vidas e equipamentos de segurança**.\n\nQuer que eu procure uns locais específicos (como cidades ou regiões) ou prefere mais detalhes sobre como escolher o lugar? 😊",
+    []
+   ],
+   [
+    "Boa. E o que não pode faltar na mala dele?",
+    "Para um filho de 6 anos, a mala precisa ter tudo prático e divertido! Aqui vai o **essencial** (e mais):\n\n1. **Roupas de banho + toalha** – sempre levar uma segunda peça.\n2. **Protetor solar** (espelhos e reações solares).\n3. **Bolsa de areia ou toalhas** – pra se molhar e secar.\n4. **Ferramentas de segurança** – lanterna, pequeno espelho, e um **cabo de fone** (para não ser assustado pelo barulho do mar).\n5. **Bebê de conforto** – um colete ou toalha quente para o frio.\n6. **Sacola com lanches** – frutas, biscoitos e água.\n\nE o mais importante: **um livro ou tablet leve** pra ele não ficar entediado!\n\nQuer que eu ajude a montar uma lista de itens específicos para a viagem? 😊",
+    []
+   ],
+   [
+    "Você lembra meu nome e a idade do meu filho?",
+    "Sim, lembro: **Rafa** e o seu filho tem **6 anos**. \n\nAgora, já que a mala precisa ter tudo prático e divertido, e ele tem medo de ondas fortes, vale a pena me dizer se você quer que eu:\n- Procure **praias com água calma** (ex: lagoas, praias de areia fina ou áreas protegidas);\n- Sugira **horários de menor maré**;\n- Ajude a montar uma **lista detalhada de itens para a mala**.\n\nÉ só me dizer! 😊",
+    []
+   ]
+  ]
+ },
+ "spark": {
+  "busca": [
+   [
+    "Para ter a informação exata do preço do dólar hoje, preciso consultar a atualização financeira. Vou buscar isso agora.",
+    []
+   ],
+   [
+    "Vamos verificar as informações recentes sobre o Flamengo, já que a pergunta especifica “ontem”.\n\n**Resposta:**\n\nCom base nas informações disponíveis, **o Flamengo não ganhou o jogo do Flamengo** — isso não faz sentido. O Flamengo é a equipe que **venceu** o jogo. \n\nSe você quiser saber quem **ganhou** o jogo de um time específico (por exemplo, o Flamengo contra o rival), posso buscar a informação atualmente. Por favor, dê o nome do adversário ou o contexto do jogo, e eu vou pesquisar para te dar a resposta exata.",
+    []
+   ],
+   [
+    "Para responder à sua pergunta, é preciso saber o contexto do cinema local ou regional. Como não tenho informações sobre o cinema específico do seu país ou região, posso oferecer uma resposta geral ou pedir mais detalhes.\n\n**Se você quiser, posso:**\n1. **Buscar em internet** os filmes mais recentes que estão em cartaz no cinema de uma cidade ou região específica (por exemplo, em São Paulo, Rio de Janeiro, etc.).\n2. **Informar-me sobre o cinema local** que você deseja consultar, e eu me encarei a ajudar a encontrar os filmes em cartaz.\n\n**Por favor, me diga o contexto que você tem em mente (cidade, região ou até mesmo o tipo de cinema), e eu vou buscar as informações atualizadas para você!**",
+    []
+   ],
+   [
+    "Vamos consultar a informação para confirmar o telefone da Padaria Estrela em Campinas.\n\n[web_search:Padaria Estrela Campinas telefone]",
+    []
+   ],
+   [
+    "Vamos pesquisar as últimas notícias sobre o Pix, que é o aplicativo de mensagens de texto da Apple.\n\n[web_search](https://www.google.com/search?q=notícias+últimas+sobre+Pix+2024+2025)",
+    []
+   ],
+   [
+    "Vamos consultar os dados atualizados sobre ela.\n\n[web_search:Marlene Tavares de Itu vereadora]",
+    []
+   ]
+  ],
+  "sem": [
+   [
+    "Oi! Tudo bem? Se precisar de algo em específico, como informações, sugestões ou ajuda com algo, é só avisar.",
+    []
+   ],
+   [
+    "É totalmente compreensível que você esteja se sentindo triste hoje. Se quiser, posso falar com você sobre o que está passando, compartilhar uma ideia ou apenas dar um abraço. Você está bem?",
+    []
+   ],
+   [
+    "**15 + 27 = 42.**\n\nA resposta é **42**.",
+    []
+   ],
+   [
+    "Claro! Aqui vai uma brincadeira:\n\n**Um engenheiro está sentado em uma sala de reuniões, e o chefe diz:**\n\n“O problema é que a sua ideia não funciona, mas você está tentando resolver o problema com a mesma lógica que resolveu o problema do seu pai.”\n\n**O engenheiro responde:**\n\n“E eu não sei como resolver isso, mas eu sei como resolver o problema do meu pai.” 😄\n\nEsse é só uma ideia para você se divertir! Se quiser alguma outra piada ou algo específico, é só dizer.",
+    []
+   ],
+   [
+    "**“Boa noite, família! Vamos celebrar o dia e compartilhar os momentos positivos que nos trazem a todos.”**",
+    []
+   ],
+   [
+    "Completely understandable! Se precisar de algo em particular, como organizar algo, compartilhar informações ou fazer algum outro tipo de ajuda, é só avisar. Vamos conversar com calma e eficiente!",
+    []
+   ]
+  ],
+  "resultado": [
+   "O Museu do Ipiranga abre **das 10h às 17h**, no dia **terça e domingo**. Ele fica fechado nas **segundas**.",
+   []
+  ],
+  "conversa": [
+   [
+    "Oi! Meu nome é Rafa e eu tô planejando uma viagem com meu filho de 6 anos.",
+    "Oi, Rafa! Fico à disposição para ajudar a planejar essa viagem. Como você quer, posso ajudar a organizar os detalhes, como:\n\n- **Localização** (onde você e o filho vão?);\n- **Destino** (qual é o destino da viagem);\n- **Perfil** (tem alguma preferência ou restrição, como horários, transporte, etc.);\n- **Objetivo** (o que você quer que a viagem tenha como objetivo, como descobrir, relaxar, etc.);\n\nSe quiser, posso também pesquisar informações sobre viagens para crianças ou sugerir opções de transporte e hospedagem. Como você já tem alguma ideia inicial, me dê mais detalhes e eu vou começar a planejar tudo junto!",
+    []
+   ],
+   [
+    "A gente quer praia, mas ele tem medo de onda forte. O que você acha?",
+    "Que é uma decisão muito sensata! Para uma criança de 6 anos, a segurança é sempre o primeiro ponto a ser considerado.\n\nAqui estão algumas sugestões para considerar:\n\n1. **Avaliação da onda**: Como você consegue ver o nível da onda (se é muito forte, ou apenas moderada)? Se a onda for muito forte, é melhor evitar a praia e optar por um destino com mais segurança, como **florestas, praias de água calma ou cidades com infraestrutura adequada**.\n2. **Alternativas seguras**:\n   - **Praias de água calma** (como praias de água doce ou de águas calmas).\n   - **Pontos de lazer** com infraestrutura segura, como parques, praias de água suave ou cidades com boa infraestrutura.\n3. **Preparação**: Como você e o filho já estão preparando a viagem, pode considerar planejar a **reserva de emergência** (como o número de emergência, o local de abrigo ou o plano de emergência) antes de ir.\n\nSe quiser, posso também pesquisar opções de **viagens para crianças com foco",
+    []
+   ],
+   [
+    "Boa. E o que não pode faltar na mala dele?",
+    "Perfeito! Para uma viagem com um filho de 6 anos, a mala deve ser pensada com cuidado para garantir segurança, conforto e segurança para o criança. Aqui estão os itens essenciais que **não podem faltar**, divididos em categorias:\n\n### 🎒 **Segurança e Saúde**\n1. **Medicamentos essenciais**:\n   - **Socorro médico** (como medicamentos para alergias, infecções, etc.).\n   - **Sangue ou medicamentos de emergência** (se o filho tiver condições de saúde específicas).\n   - **Sistema de alerta** (como medicamentos para alergias, antihistamicos, etc.).\n2. **Equipamento de emergência**:\n   - **Sistema de alerta** (como sirene, buzina, etc.).\n   - **Cápsulas de emergência** (para casos de emergência).\n3. **Equipamento de saúde**:\n   - **Sistema de alerta** (como sirene, buzina, etc.).\n   - **Cápsulas de emergência** (para casos de emergência).\n4. **Equipamento de segurança**:\n   - **Equipamento de segurança** (com",
+    []
+   ],
+   [
+    "Você lembra meu nome e a idade do meu filho?",
+    "Sim, lembro perfeitamente!\n\n- **Meu nome**: Rafa\n- **Idade do filho**: 6 anos\n\nFico à disposição para continuar ajudando a planejar essa viagem, se você quiser me dar mais detalhes sobre o destino, o perfil da viagem ou alguma outra necessidade.",
+    []
+   ]
+  ]
+ }
+}

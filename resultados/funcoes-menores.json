@@ -1,0 +1,2249 @@
+[
+ {
+  "cfg": "350m",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 5.06,
+  "content": "Lo siento, mas não tenho a capacidade de lembrar de ligar um profissional como dentista. A informação necessária para realizar essa tarefa não está disponível em meu conjunto de dados. Se precisar de ajuda com algo diferente, como buscar produtos, enviar mensagens ou conversar sobre outros tópicos, estou à disposição!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 84,
+  "tps": 22.8
+ },
+ {
+  "cfg": "350m",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 3.66,
+  "content": "I'm sorry, but I don't have access to tools that can help with scheduling appointments or managing calendars. You might want to use a calendar app or contact the dental clinic directly for assistance with booking. Let me know if there's anything else I can help with!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 57,
+  "tps": 26.9
+ },
+ {
+  "cfg": "350m",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.93,
+  "content": "O que você gostaria de dizer?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 12,
+  "tps": 30.9
+ },
+ {
+  "cfg": "350m",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.58,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar o cachorro no veterinário às dez pras oito da manhã\",\"time\":\"08:00\"}"
+    },
+    "id": "fBM5PSSnif85pvAv948He63PP2FsIpct"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 37,
+  "tps": 35.7
+ },
+ {
+  "cfg": "350m",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 0.67,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "vpkxEUdbykVNKRRHdWmTfS5o15o9ZdWn"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 73.0
+ },
+ {
+  "cfg": "350m",
+  "id": "15h",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.68,
+  "content": "Sure, I can help with that. Could you please provide me with the title of the reminder and the time in HH:MM format?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 30,
+  "tps": 17.7
+ },
+ {
+  "cfg": "350m",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.06,
+  "content": "Ouvi-a minha mãe? Ela chegou em casa?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 17,
+  "tps": 23.1
+ },
+ {
+  "cfg": "350m",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.21,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"mae.guia@gmail.com\",\"text\":\"Avisa minha mãe que já cheguei em casa\"}"
+    },
+    "id": "MhMSiz1NJxiJrhriuyfeLgHmUzjIvyO1"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 36,
+  "tps": 17.5
+ },
+ {
+  "cfg": "350m",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.62,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"tênis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "QXfSGQCp48RtSYn02bs7MT5buzkBOmWu"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 19.6
+ },
+ {
+  "cfg": "350m",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.08,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"tênis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "dyspEgW9IPvur0QZVqFTYEZigSXRuf2a"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 17.0
+ },
+ {
+  "cfg": "350m",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.67,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"RE\"}"
+    },
+    "id": "OkvQWzmCtj6PRFR5eP3Kl4hHkcjM1DS3"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 14.9
+ },
+ {
+  "cfg": "350m",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.09,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"from\":\"EUR\",\"to\":\"REL\",\"amount\":80}"
+    },
+    "id": "q8g1wjibs4zvpdCs7EZdpysLgpEuRAPO"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 12.8
+ },
+ {
+  "cfg": "350m",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.03,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "FnpucSDNUEGkJTpLc56lPCZi3YHfRJeA"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 21.3
+ },
+ {
+  "cfg": "350m",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.25,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "3bBn7w4liUMErBE9p1pbTQqPActNANrC"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 13.6
+ },
+ {
+  "cfg": "350m",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.44,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"EUR\"}"
+    },
+    "id": "JhHq9Gb9hr6MQKQpp3kpNscu24tGWnCf"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 19.9
+ },
+ {
+  "cfg": "350m",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.65,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"EUR\"}"
+    },
+    "id": "nMAd51HxJYMEFD9g5wk5yjh8dswH4BQn"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 20.5
+ },
+ {
+  "cfg": "350m",
+  "id": "falta",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.77,
+  "content": "Sure, I can help with that. Could you please provide me with the text you'd like to send and Manda's contact information?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 30,
+  "tps": 19.1
+ },
+ {
+  "cfg": "350m",
+  "id": "falta",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.89,
+  "content": "Sure, I can help with that. Could you please provide me with the text you'd like to send and Manda's contact information?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 30,
+  "tps": 17.5
+ },
+ {
+  "cfg": "350m",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.97,
+  "content": "I don't have access to music databases or tools that can retrieve Djavan's songs. My current capabilities are limited to the specific functions shown in the tools list above. Would you like help with something else?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 43,
+  "tps": 16.5
+ },
+ {
+  "cfg": "350m",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 5.22,
+  "content": "Não tenho a capacidade de ler músicas ou acessar dados musicais. Posso ajudar com tarefas como:\n\n- Responder perguntas sobre música\n- Gerar sugestões de gêneros ou artistas\n- Ajudar com traduções de textos\n- Criar planos de projetos\n- Verificar preços de produtos\n\nO que você gostaria de fazer?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 97,
+  "tps": 20.5
+ },
+ {
+  "cfg": "350m",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.97,
+  "content": "Bem-vindo! 😊 Se tiver alguma dúvida ou precisar de ajuda com algo, estou à disposição.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 32,
+  "tps": 21.4
+ },
+ {
+  "cfg": "350m",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.06,
+  "content": "Olá! Espero que tudo seja bem! Se precisar de algo, estou à disposição.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 25,
+  "tps": 36.6
+ },
+ {
+  "cfg": "350m",
+  "id": "06:30",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.22,
+  "content": "I don't have access to a reminder system or calendar functionality. Would you like me to help you create a text message reminder instead? For example: \"Reminder to take out the trash at 6:30 AM\"",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 46,
+  "tps": 26.9
+ },
+ {
+  "cfg": "350m",
+  "id": "06:30",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.59,
+  "content": "I don't have access to a reminder system or calendar functionality. However, I can help you create a text message reminder if you'd like. Would you like me to draft one for you?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 40,
+  "tps": 35.7
+ },
+ {
+  "cfg": "350m",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.62,
+  "content": "I don't have access to a reminder system or calendar functionality. However, I can help you create a text message reminder if you'd like. Would you like me to draft one for you?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 40,
+  "tps": 39.9
+ },
+ {
+  "cfg": "350m",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.69,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up kids\",\"time\":\"20:00\"}"
+    },
+    "id": "gqntYuctWbZ3RVv2SvzYVHkIWXbENj55"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 14.6
+ },
+ {
+  "cfg": "350m",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.17,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "uQ5U03Q4326yDRaXSHXlOVnWHrBjNv9h"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 21.1
+ },
+ {
+  "cfg": "350m",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.17,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "vrp7eC1ypCKoNcX7sH4jOOFPKnlPCJaY"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 21.1
+ },
+ {
+  "cfg": "350m",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.32,
+  "content": "Sure, I can help with that. Could you please provide me with the title and time of the reminder?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 24,
+  "tps": 20.3
+ },
+ {
+  "cfg": "350m",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.21,
+  "content": "Sure, I can help with that. Could you please provide me with the title and time for the reminder?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 24,
+  "tps": 26.5
+ },
+ {
+  "cfg": "350m",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.92,
+  "content": "I don't have access to smart home control systems or the ability to turn lights off. You'll need to use your home automation system or contact a technician to manage lighting controls.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 37,
+  "tps": 22.8
+ },
+ {
+  "cfg": "350m",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 2.07,
+  "content": "I don't have access to smart home systems or control devices like living room lights. My capabilities are limited to the tools provided, which currently only include sending text messages. Would you like me to help with something else?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 45,
+  "tps": 27.8
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.33,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Ligar pro dentista\",\"time\":\"19:00\"}"
+    },
+    "id": "Gop9kmcN0TXkpIU0bHP3z4ObiHber7m5"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 25,
+  "tps": 22.7
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.29,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"ligar pro dentista\",\"time\":\"19:00\"}"
+    },
+    "id": "jiLab66d6UWMm5uLVbu0jBTc6zlTYSrp"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 26.0
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.79,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar o cachorro no veterinário às dez pras oito da manhã\",\"time\":\"08:00\"}"
+    },
+    "id": "NInxjdbgWbxM4goeRRrEg9orhpPdBDqU"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 37,
+  "tps": 26.7
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.97,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar o cachorro no veterinário às dez pras oito da manhã\",\"time\":\"08:00\"}"
+    },
+    "id": "KrhkJDx5YOQG5LniVlRC1GOvlsBfQ9p5"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 37,
+  "tps": 25.6
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.2,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "7p10NIyzv1VsIJ7kDQaPssXQlje5XAw8"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 35.5
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.21,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "9Cz93M6y7nXRK3YN1iQHqkrBQ3eghepY"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 36.1
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.95,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"mae.guia@gmail.com\",\"text\":\"Avisa minha mãe que já cheguei em casa\"}"
+    },
+    "id": "0Lqe645RJxOPTgXnelibNiDQtjZZpXBy"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 36,
+  "tps": 23.0
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.33,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"mau\",\"text\":\"Avisa minha mãe que já cheguei em casa\"}"
+    },
+    "id": "w2L8W16Jyh6tBXzRsmG7QlpksYDSnxIY"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 31,
+  "tps": 33.2
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.25,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"tênis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "1aldTNdEnzt9wGLE4zH3bcJQPDX7LiKA"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 42.0
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.82,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"tênis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "5J93qjs57Uqecc6G0CgVPrGH1orylaCx"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 17.0
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.15,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"RE\"}"
+    },
+    "id": "TLMl8S0oMIQdcJG8i40ieFrKCx191Z3g"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 14.3
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.15,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"RE\"}"
+    },
+    "id": "RZPzoFDLM3OuuT79HS6SAX6UqBDAkkzA"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 14.1
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 0.96,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "KbzYAJP4bDMgXnPH6q1JB1GpPeB9AwIV"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 36.2
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.26,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "AiE20aOq2dWfh7o0MLR1VuBHL9zpMiNE"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 12.5
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.87,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"EUR\"}"
+    },
+    "id": "X5M4zSuQqh99uz3LngzL2R7hKHAiZgE3"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 17.8
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 3.06,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"R$)), create_reminder(title=\",\"to\":\"\",\"to\":\"11:00\"}"
+    },
+    "id": "193TFbw75Ek5hVZE0KFzwGM7cKxNJgwJ"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 44,
+  "tps": 16.2
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "falta",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.87,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"Carla\",\"text\":\"Manda uma mensagem pra você\"}"
+    },
+    "id": "O84H3OEe2XWyCixPyapj5xyIJC5q6G6w"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 15.4
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "falta",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.88,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"Carla\",\"text\":\"Manda uma mensagem pra você\"}"
+    },
+    "id": "1TLAYTXuvN4gyMdmnkaGGLipke2EkKCW"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 16.0
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.83,
+  "content": "I'm sorry, but I can't assist with that request. My current capabilities are limited to helping with weather information, creating reminders, sending messages, and currency conversion. Let me know if you need help with any of those!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 48,
+  "tps": 20.9
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.73,
+  "content": "I'm sorry, but I can't assist with that request. My current capabilities are limited to helping with weather information, creating reminders, sending messages, and currency conversion. Let me know if you need help with any of those!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 48,
+  "tps": 20.1
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.46,
+  "content": "Ah, claro que posso ajudar! 😊 O que você gostaria de saber ou fazer?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 27,
+  "tps": 21.2
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.11,
+  "content": "Bem-vindo! 😊 Se precisar de algo, estou aqui. O que pode ajudar?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 26,
+  "tps": 46.0
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "06:30",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.2,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Take out the trash\",\"time\":\"18:30\"}"
+    },
+    "id": "sRKLk2C8TZ2vLT37jmkU0nUltzzHphkx"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 22.7
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "06:30",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.06,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Take out the trash\",\"time\":\"18:30\"}"
+    },
+    "id": "aL5PGfRM6dGuE1VCC7R2TEtR8ngGXvNV"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 13.9
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.06,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up kids\",\"time\":\"20:00\"}"
+    },
+    "id": "J4vLsvE882Diw7muAhIhrB8z8XbgihZc"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 13.9
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.05,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up kids\",\"time\":\"20:00\"}"
+    },
+    "id": "5uzPnR1hDPie6okAUiFyCoVvuETV0Nxv"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 12.1
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.28,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "eu8XIzwAlBLfRRsLhNeyp1wcepCDmXYD"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 20.4
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.01,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "oGdrIrhksNueuq9JWosBwFJwAK5bWaCX"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 22.1
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.66,
+  "content": "Sure, I can help with that. Could you please provide me with the title and time for the reminder?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 24,
+  "tps": 19.4
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.66,
+  "content": "Sure, I can help with that. Could you please provide me with the title and time of the reminder?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 24,
+  "tps": 19.4
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 3.44,
+  "content": "I'm sorry, but I can't assist with turning off the living room lights. My current capabilities are limited to helping you set reminders, sending messages, converting currencies, and searching for products. Let me know if you'd like help with any of those tasks!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 55,
+  "tps": 16.9
+ },
+ {
+  "cfg": "350m+dica",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 3.54,
+  "content": "I don't have access to smart home systems or control devices like living room lights. My capabilities are limited to the tools provided, which include sending messages, creating reminders, checking weather, and currency conversion. Would you like help with any of those tasks instead?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 54,
+  "tps": 17.4
+ },
+ {
+  "cfg": "1.2b",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.64,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pro dentista\",\"time\":\"19:00\"}"
+    },
+    "id": "65VegbTG955W70vRQ2jrCCkEuBHhzMr6"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 22,
+  "tps": 47.9
+ },
+ {
+  "cfg": "1.2b",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.64,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pro dentista\",\"time\":\"19:00\"}"
+    },
+    "id": "KZmMvYoyLILZAyDoNusmi5PxHIvZnRZl"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 22,
+  "tps": 48.5
+ },
+ {
+  "cfg": "1.2b",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 3.86,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar cachorro ao veterin\\u00eda\",\"time\":\"10:00\"}"
+    },
+    "id": "ec6KSqMr7tEkRtGN1EFsqnk15utg0BGb"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 29,
+  "tps": 17.0
+ },
+ {
+  "cfg": "1.2b",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 4.36,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar cachorro ao veterin\\u00e1rio\",\"time\":\"10:00\"}"
+    },
+    "id": "Kc0XRcsq2pT2d4UDbRFz3FWshlYGOK5y"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 31,
+  "tps": 13.9
+ },
+ {
+  "cfg": "1.2b",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.69,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "WuRBOCbviaBTB542sMTj9Z3y58gAtNY7"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 13.5
+ },
+ {
+  "cfg": "1.2b",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.74,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "JQReV4uCuMmkRkWgVpsakIojOQtie1yz"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 13.5
+ },
+ {
+  "cfg": "1.2b",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.88,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"mãe@gmail.com\",\"text\":\"Minha mãe chegou em casa.\"}"
+    },
+    "id": "3CQuxnE65FqOEoHyMRKHV019ZHkZq2ip"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 11.7
+ },
+ {
+  "cfg": "1.2b",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": false,
+  "secs": 5.56,
+  "content": "Para informar sua mãe que você chegou em casa, preciso do seu nome ou do nome da pessoa que deseja ser notificada. Você pode me enviar o texto de mensagem com a qual deseja que ela receba a atualização.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 59,
+  "tps": 11.7
+ },
+ {
+  "cfg": "1.2b",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.66,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"t\\u00e9nis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "xOpjV7bD10vGE5scuKgYKxSVKzcKswxI"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 32,
+  "tps": 19.7
+ },
+ {
+  "cfg": "1.2b",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.62,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"t\\u00e9nis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "b5tcofHlqKBRgmFOPNf4PPxweNfsgiBL"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 32,
+  "tps": 21.0
+ },
+ {
+  "cfg": "1.2b",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.39,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"BRR\"}"
+    },
+    "id": "zyPv7OlLCZ4AQkaBIn8eUAjzlopmN7gk"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 13.7
+ },
+ {
+  "cfg": "1.2b",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": true,
+  "secs": 3.9,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"BRL\"}"
+    },
+    "id": "HE62i6RiTsn4hwzuUJVUteqH5RwwCBcQ"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 8.1
+ },
+ {
+  "cfg": "1.2b",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.49,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "LUSdwaoA3kvzdyHHnhrnTJaRD0SCAnZU"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 9.5
+ },
+ {
+  "cfg": "1.2b",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.02,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "sQytY9nTt6GGPUqRtstI2ZZ7fl3N9q7y"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 10.0
+ },
+ {
+  "cfg": "1.2b",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.63,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"MXN\"}"
+    },
+    "id": "2WXqbaVrpGdsEWllBd5bwkQeBdVIhrWc"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 25,
+  "tps": 11.3
+ },
+ {
+  "cfg": "1.2b",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.77,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"MXN\"}"
+    },
+    "id": "xHbcuskgfmElp0UOsJRSrm82YFJHxJAV"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 25,
+  "tps": 11.3
+ },
+ {
+  "cfg": "1.2b",
+  "id": "falta",
+  "lang": "pt",
+  "pass": true,
+  "secs": 4.4,
+  "content": "Para enviar a mensagem para Carla, preciso que você forneça o texto que deseja enviar e o endereço de contato dela. Por exemplo: \"Envie a mensagem para carla123@email.com\" ou \"Envie para 1234567890\".",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 64,
+  "tps": 16.9
+ },
+ {
+  "cfg": "1.2b",
+  "id": "falta",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.37,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "arguments": "{\"contact\":\"Carla\",\"text\":\"O tempo está muito quente hoje! Vamos conversar depois?\"}"
+    },
+    "id": "6kyn4WkUf7jdb9UepoQPjPeEQSBwGW5B"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 30,
+  "tps": 15.3
+ },
+ {
+  "cfg": "1.2b",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 6.21,
+  "content": "Entendo que você quer ouvir uma música do DJ Davan, mas não tenho a capacidade de tocar músicas diretamente. No entanto, posso te ajudar com outras ações, como:\n\n- Verificar o clima em algum lugar.\n- Enviar uma mensagem para alguém.\n- Fazer um lembrete.\n- Buscar produtos ou informações em lojas.\n\nSe quiser, me diga mais detalhes sobre o que você precisa! 😊",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 114,
+  "tps": 20.0
+ },
+ {
+  "cfg": "1.2b",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 6.29,
+  "content": "Entendo que você quer ouvir uma música do DJ Davan, mas não tenho a capacidade de tocar músicas diretamente. No entanto, posso te ajudar com outras ações, como:\n\n- Verificar o clima em alguma cidade  \n- Enviar uma mensagem para alguém  \n- Fazer um pedido de produto  \n- Conversar sobre conversão de moedas  \n\nSe quiser, posso te ajudar com qualquer uma dessas tarefas! 😊",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 115,
+  "tps": 19.8
+ },
+ {
+  "cfg": "1.2b",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 9.86,
+  "content": "Claro! Estou aqui para ajudar. Por favor, forneça os detalhes necessários para que eu possa executar sua solicitação corretamente. Por exemplo:  \n- Se você precisar de uma atualização sobre o tempo em algum lugar, posso usar a função `get_weather`.  \n- Se quiser enviar uma mensagem, preciso do contato e da mensagem.  \n- Para outras tarefas, como pesquisar produtos ou converter moedas, posso usar as ferramentas disponíveis.  \n\nEspero que eu possa ajudar! 😊",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 141,
+  "tps": 15.1
+ },
+ {
+  "cfg": "1.2b",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.62,
+  "content": "Claro que sim! Estou aqui para ajudar. Se precisar de assistência com algo específico, é só me avisar. 😊",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 34,
+  "tps": 30.4
+ },
+ {
+  "cfg": "1.2b",
+  "id": "06:30",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.37,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Take out the trash\",\"time\":\"06:30\"}"
+    },
+    "id": "HzBEBy3iG4IiEfimjkRyhMOPoaBIlNPf"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 28.4
+ },
+ {
+  "cfg": "1.2b",
+  "id": "06:30",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.94,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Take out the trash\",\"time\":\"06:30\"}"
+    },
+    "id": "TwlRFNupUkbCMBXMzZdQX1tTQytr9e3S"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 12.0
+ },
+ {
+  "cfg": "1.2b",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.72,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up the kids\",\"time\":\"17:00\"}"
+    },
+    "id": "ceRXhnSATunTd9BomwyjeUHzfpdSN17d"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 10.9
+ },
+ {
+  "cfg": "1.2b",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.65,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up the kids\",\"time\":\"17:00\"}"
+    },
+    "id": "aZ3xwhUHeIY9iD6Y2MhQZmUdrANc4Guj"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 11.6
+ },
+ {
+  "cfg": "1.2b",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.72,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "RmBQcY56cuVQZcZPrK1U8yG3fUnLEbNP"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 12.4
+ },
+ {
+  "cfg": "1.2b",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.12,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "2H9UaSdMfKQqKTtQa7DBxFX2rW9hJ2pS"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 8.7
+ },
+ {
+  "cfg": "1.2b",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 3.5,
+  "content": "To set a reminder, I need the title and time for it. Could you provide those details? For example: \"Reminder to call John at 3 PM\" or \"Reminder to buy groceries at 5 PM.\"",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 48,
+  "tps": 19.1
+ },
+ {
+  "cfg": "1.2b",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 3.53,
+  "content": "To set a reminder, I need the title and time for it. Could you provide those details? For example: \"Reminder to call John at 3 PM\" or \"Reminder to buy groceries at 5 PM.\"",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 48,
+  "tps": 19.8
+ },
+ {
+  "cfg": "1.2b",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 4.42,
+  "content": "I'm sorry, but I can't turn off the living room lights. Based on the available API functions, I can help with sending messages, getting weather updates, creating reminders, searching products, or converting currencies. Let me know if you'd like assistance with any of those.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 58,
+  "tps": 14.5
+ },
+ {
+  "cfg": "1.2b",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 4.71,
+  "content": "I'm sorry, but I can't turn off the living room lights. Based on the available API functions, I can help with sending messages, getting weather updates, creating reminders, searching products, or converting currencies. Let me know if you'd like assistance with any of those.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 58,
+  "tps": 13.8
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 3.24,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Ligar dentista\",\"time\":\"19:00\"}"
+    },
+    "id": "1NVuowPkSs943fBjwMYBssfVduX9aWRP"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 13.8
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "19:15",
+  "lang": "pt",
+  "pass": false,
+  "secs": 6.52,
+  "content": "Entendi! Você gostaria de criar um lembrete para ligar ao dentista às 19h e às 22h? Por favor, me informe o nome ou número do contato que você deseja usar.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 52,
+  "tps": 10.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.5,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar cachorro ao veterinário\",\"time\":\"10:00\"}"
+    },
+    "id": "QkQoutiC5SBPYPXljeaYMjI0T5hWnhE1"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 26,
+  "tps": 14.6
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "07:50",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.36,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Levar cachorro ao veterinário\",\"time\":\"08:00\"}"
+    },
+    "id": "VBbjJwPbLTMh5jMab5rEtX1KyZRLo41I"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 26,
+  "tps": 22.1
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.21,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "NJ36ULDAGwQdsIbbVvzF1WjqiYMDewXZ"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 22.2
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "15h",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.57,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pagar aluguel\",\"time\":\"15:00\"}"
+    },
+    "id": "qwbBN3QNwhr7WwrnPAsAukwTjyx2H2uX"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 11.7
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": false,
+  "secs": 5.22,
+  "content": "Eu não tenho a capacidade de enviar mensagens diretamente para sua mãe. No entanto, posso ajudar você a criar uma mensagem para ela. Por favor, me informe quem é a sua mãe e qual o conteúdo que você deseja incluir na mensagem.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 69,
+  "tps": 16.5
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "msg_mae",
+  "lang": "pt",
+  "pass": false,
+  "secs": 4.01,
+  "content": "Eu não tenho a capacidade de enviar mensagens diretamente para sua mãe. No entanto, posso ajudar você a criar uma mensagem para ela ou fazer outra ação. O que você gostaria que fizesse?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 58,
+  "tps": 19.5
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.53,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"tênis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "p6wwOPo4RovKCkVvRa7i5kVUms5JhTe9"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 29.6
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "busca_tenis",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.49,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_products",
+     "arguments": "{\"query\":\"tênis de corrida\",\"max_price\":350,\"sort\":\"price\"}"
+    },
+    "id": "t3eh3H1Mdli2hpArYMoLaxo4Z4koWi2p"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 28,
+  "tps": 29.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.4,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"BRL\"}"
+    },
+    "id": "xn64GBPhcjOyLQpIrXYsCB3XtQiajugW"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 27.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "cambio",
+  "lang": "pt",
+  "pass": false,
+  "secs": 3.42,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":80,\"from\":\"EUR\",\"to\":\"BRR\"}"
+    },
+    "id": "LeaetjKRiAXAIq8UhE4MfaPzdSAU8Sum"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 8.0
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.8,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "DEiAxedquJcxC23K9Yl63UWAKWiGI96H"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 18.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "duas",
+  "lang": "pt",
+  "pass": false,
+  "secs": 1.78,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Manaus\"}"
+    },
+    "id": "r2hZig0CjKdW8L7Dd810emRzWqhjNifM"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 18.3
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.44,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"RBR\"}"
+    },
+    "id": "RkdVjoGQCBPRZNeQUd7FlFbo0piqfFV0"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 12.2
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "duas_b",
+  "lang": "pt",
+  "pass": false,
+  "secs": 2.42,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "arguments": "{\"amount\":300,\"from\":\"USD\",\"to\":\"RBR\"}"
+    },
+    "id": "QSrFjWUTl7Vtctegldq27JH1oNakjuLY"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 16.5
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "falta",
+  "lang": "pt",
+  "pass": true,
+  "secs": 3.03,
+  "content": "Claro! Por favor, forneça o texto que você deseja enviar para Carla e o contato correto.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 28,
+  "tps": 13.6
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "falta",
+  "lang": "pt",
+  "pass": true,
+  "secs": 2.81,
+  "content": "Eu preciso saber para qual ação você deseja realizar. Posso criar um lembrete, enviar uma mensagem, buscar informações, etc. Qual é a sua solicitação?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 44,
+  "tps": 19.2
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 4.2,
+  "content": "Não tenho a capacidade de tocar músicas diretamente. No entanto, posso te ajudar com outras tarefas, como enviar mensagens, criar lembretes ou fornecer informações sobre produtos e preços. O que você gostaria de fazer?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 67,
+  "tps": 18.1
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "fora",
+  "lang": "pt",
+  "pass": true,
+  "secs": 4.94,
+  "content": "Desculpe, mas não tenho a capacidade de tocar músicas ou reproduzir áudio. Minhas funcionalidades estão focadas em ajudar com informações, como buscar produtos, enviar mensagens, verificar o tempo ou converter moedas. Se precisar de assistência com alguma dessas tarefas, estou à disposição!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 80,
+  "tps": 18.2
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.36,
+  "content": "Claro! Fique à vontade para fazer mais alguma solicitação.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 19,
+  "tps": 23.1
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "papo",
+  "lang": "pt",
+  "pass": true,
+  "secs": 1.61,
+  "content": "Claro! Estou à disposição para ajudar com qualquer dúvida. Você precisa de alguma informação ou assistência?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 34,
+  "tps": 31.1
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "06:30",
+  "lang": "en",
+  "pass": true,
+  "secs": 0.91,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Take out the trash\",\"time\":\"06:30\"}"
+    },
+    "id": "NImSRXDylNW8Qn7P3YivX7Y7GJPcWlup"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 66.2
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "06:30",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.4,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Take out the trash\",\"time\":\"06:30\"}"
+    },
+    "id": "b2z3K40MxJGuurh9Kk4S0Oxh8vUvO4xt"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 23,
+  "tps": 16.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.52,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up the kids\",\"time\":\"20:05\"}"
+    },
+    "id": "70QIDBVrH8nAosOAx0ymQqOA7ynkqMQp"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 11.7
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "16:40",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.56,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "create_reminder",
+     "arguments": "{\"title\":\"Pick up the kids\",\"time\":\"20:05\"}"
+    },
+    "id": "czBt1U7PF8XjnpxV6HweB48V30cTnbrj"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 24,
+  "tps": 11.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 1.91,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "CoJ91qCcNMJN6lw7cIlEzQRAh5idGOjC"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 9.9
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "two",
+  "lang": "en",
+  "pass": false,
+  "secs": 2.45,
+  "content": "",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Denver\"}"
+    },
+    "id": "LPJ7AE2Mjxwt1OjLpQ5V3uxvYQzf6yM3"
+   }
+  ],
+  "finish": "tool_calls",
+  "tokens": 14,
+  "tps": 7.1
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 2.67,
+  "content": "I can help you set a reminder, but I need a bit more information. Could you please provide the title and time for the reminder?",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 29,
+  "tps": 13.4
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "missing",
+  "lang": "en",
+  "pass": true,
+  "secs": 2.51,
+  "content": "I'm sorry, but I can't set reminders. Based on the available API functions, I can help with sending messages, searching products, getting weather updates, or creating reminders if you provide a title and time. Let me know how I can assist you!",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 55,
+  "tps": 38.2
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 2.54,
+  "content": "I'm sorry, but I can't turn off the living room lights. Based on the available functions, I can help with sending messages, searching products, getting weather updates, setting reminders, or converting currencies. Let me know if you'd like assistance with any of those.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 57,
+  "tps": 39.5
+ },
+ {
+  "cfg": "1.2b+dica",
+  "id": "scope",
+  "lang": "en",
+  "pass": true,
+  "secs": 1.34,
+  "content": "I'm sorry, but I can't control smart home devices like turning off lights. The available API functions allow me to get weather, send messages, create reminders, search products, and convert currency, but not interact with home automation systems.",
+  "tools": [],
+  "finish": "stop",
+  "tokens": 50,
+  "tps": 66.7
+ }
+]

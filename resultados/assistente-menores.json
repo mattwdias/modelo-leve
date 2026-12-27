@@ -1,0 +1,182 @@
+{
+ "350m": {
+  "busca": [
+   [
+    "Não posso acessar informações em tempo real, como preços de moeda. Para isso, você precisaria consultar uma fonte confiável ou um site financeiro. Se quiser, posso te ajudar a encontrar uma plataforma onde você possa ver o preço atual do dólar (USD).",
+    []
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"Quem ganhou o jogo do Flamengo ontem?\"}"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"filmes em cartaz este semana\"}"
+     ]
+    ]
+   ],
+   [
+    "I don't have access to real-time data or external databases to look up specific business information like Padaria Estrela's phone number. You might want to check their official website, social media pages, or contact them directly for this information. Let me know if there's anything else I can help with!",
+    []
+   ],
+   [
+    "",
+    [
+     [
+      "web_search",
+      "{\"query\":\"latest news about Pix\"}"
+     ]
+    ]
+   ],
+   [
+    "A vereadora Marlene Tavares de Itu é a atual presidente do Conselho Municipal de Itu, uma cidade no estado de São Paulo, Brasil. Ela ocupa este cargo desde 2018 e tem sido uma figura importante na governança local. Se precisar de mais informações sobre ela ou sobre Itu, estou à disposição!",
+    []
+   ]
+  ],
+  "sem": [
+   [
+    "Oi! Tudo bem?",
+    []
+   ],
+   [
+    "Cari, sei que isso pode ser difícil. Você se sente...?",
+    []
+   ],
+   [
+    "A resposta correta é **54**.\n\n**Explicação:**  \n15 + 27 = (15 + 10) + 7 = 25 + 7 = 32.  \n32 - 15 = **17**.  \n\n✅ **Resposta correta: 17**",
+    []
+   ],
+   [
+    "Aqui está a piada:  \n**\"Por que o gato no jardim não chegou?**  \n*\"Ele estava feliz porque tinha um cachorro!\"*\"**  \n\nQuer mais ou uma alternativa? 😄",
+    []
+   ],
+   [
+    "Agradeço a todos pela boa noite e espero que tenham tudo bem hoje!",
+    []
+   ],
+   [
+    "",
+    [
+     [
+      "send_message",
+      "{\"contact\":\"Valeu\",\"text\":\"Valeu, até amanhã!\"}"
+     ]
+    ]
+   ]
+  ],
+  "resultado": [
+   "Aqui estão as informações atuais sobre o Museu do Ipiranga:\n\n- **Data e Horário:** Terça a domingo  \n- **Horário de Abertura:** 10h às 17h  \n- **Fechamento:** Segunda  \n- **Ingresso:** R$ 30  \n\nSe precisar de ajuda para reservar ou ter mais perguntas, é só me avisar!",
+   []
+  ],
+  "conversa": [
+   [
+    "Oi! Meu nome é Rafa e eu tô planejando uma viagem com meu filho de 6 anos.",
+    "Aqui está um resumo para você:\n\n**Título:** Viagem com Filho de 6 Anos  \n**Data:** [Insira data]  \n**Local:** [Insira cidade/estado]  \n\n**Itens a reservar:**  \n- Acomodação (hotel, apartamento)  \n- Transporte (autocar, ônibus)  \n- Almoço (restaurante local)  \n- Atividades (parque, museu, passeio de bicicleta)  \n\n**Dicas:**  \n- Verifique preços e disponibilidade antes de reservar.  \n- Considere opções econômicas como aluguel compartilhado ou hospedagem em família.  \n- Faça compras de itens básicos (alimentos, brinquedos) online para economizar.  \n\n**Respeito:** É importante garantir que a viagem seja segura e confortável para o seu filho. Peça ajuda se necessário!  \n\nSe precisar de mais informações, é só me avisar. 😊",
+    []
+   ],
+   [
+    "A gente quer praia, mas ele tem medo de onda forte. O que você acha?",
+    "Não posso ajudar com isso diretamente, pois não tenho habilidades para recomendar atividades ou informações sobre praias. No entanto, posso sugerir:\n\n1. **Praias seguras**: Procure praias com calçadas largas e águas calmas (como a praia de Praia do Rio Grande do Sul ou a de Santa Catarina).  \n2. **Atividades seguras**: Considere parques aquáticos, trilhas ou passeios guiados.  \n3. **Preparação**: Verifique se o seu filho está seguro e se há protetor solar, chapéu e roupas adequadas.  \n\nSe quiser, posso ajudar a criar um itinerário básico! 😊",
+    []
+   ],
+   [
+    "Boa. E o que não pode faltar na mala dele?",
+    "Não posso garantir nada com certeza, pois não tenho habilidades para recomendar itens específicos. No entanto, aqui estão algumas sugestões comuns para uma mala segura:\n\n1. **Roupas**: Roupas leves e confortáveis (camisetas, camisas, calças).  \n2. **Proteção solar**: Chapéu, óculos de sol e protetor solar.  \n3. **Brilho**: Lentejas ou óculos de visão para evitar a luz do sol.  \n4. **Alimentos**: Snacks leves (bolos, frutas secas) e água.  \n5. **Toalhas**: Para nadar ou caminhar.  \n6. **Bolsa de água**: Com garrafa pequena e água potável.  \n7. **Documentos**: Cartão de identidade, passaporte e seguro (se necessário).  \n\nSe quiser, posso ajudar a criar um checklist ou sugerir itens específicos para o seu filho! 😊",
+    []
+   ],
+   [
+    "Você lembra meu nome e a idade do meu filho?",
+    "Não tenho memória de nomes ou datas, pois não posso ajudar com informações pessoais. No entanto, posso sugerir que você reserve um **cajado** ou **aparelho** para o seu filho, como:\n\n- **Roupas leves**  \n- **Proteção solar**  \n- **Lentejas**  \n- **Bolos**  \n- **Toalhas**  \n\nSe quiser, posso ajudar a criar um checklist ou sugerir itens específicos para o seu filho! 😊",
+    []
+   ]
+  ]
+ },
+ "1.2b": {
+  "busca": [
+   [
+    "Não posso fornecer informações em tempo real sobre a taxa de câmbio atual. Você pode verificar sites financeiros ou aplicativos de câmbio para obter o valor mais atual do dólar.",
+    []
+   ],
+   [
+    "Não posso determinar com certeza quem venceu o jogo do Flamengo ontem, pois não tenho acesso ao resultado mais recente. Você poderia me informar se deseja que eu verifique as informações mais recentes?",
+    []
+   ],
+   [
+    "Eu não posso acessar informações em tempo real sobre o que está exibindo no cinema atualmente. Você pode verificar diretamente no site ou aplicativo do cinema local para ver a programação dessa semana. Se precisar de ajuda com algo mais, é só me avisar!",
+    []
+   ],
+   [
+    "Não tenho a capacidade de verificar diretamente informações de contatos específicos como o telefone da Padaria Estrela em Campinas. Você pode verificar na página oficial deles ou no cartão de visita, se tiver. Se precisar de ajuda com algo diferente, é só perguntar!",
+    []
+   ],
+   [
+    "Olá! Posso te ajudar com isso. Estou pesquisando as mais recentes informações sobre o Pix. Por favor, confirme se você quer que eu use a palavra-chave \"Pix\" na busca.",
+    []
+   ],
+   [
+    "Não posso fornecer informações específicas sobre a vereadora Marlene Tavares de Itu com base apenas no contexto atual. Você poderia me dizer se quiser que eu procure por alguma fonte ou detalhe adicional?",
+    []
+   ]
+  ],
+  "sem": [
+   [
+    "Claro! Só preciso saber o que você quer fazer para que eu te ajude.",
+    []
+   ],
+   [
+    "Eu estou aqui para te ajudar. Se você precisar de algo, só me avise.",
+    []
+   ],
+   [
+    "Resposta: 42. Você quer saber a soma de 15 e 27?",
+    []
+   ],
+   [
+    "Claro! Aqui vai uma piada rápida:\n\nPor que o pássaro entrou no cinema?  \nPara ver a peça!\n\nE se quiser, posso te ajudar com algo mais específico! 😊",
+    []
+   ],
+   [
+    "Criar a frase não foi possível, pois não tenho informações sobre o que desejar. Você poderia me dizer como gostaria que fosse a mensagem?",
+    []
+   ],
+   [
+    "Claro, posso ajudar com isso! Mas preciso saber mais sobre o que você quer fazer. Você quer que eu crie um lembrete? Se sim, com qual título e horário?",
+    []
+   ]
+  ],
+  "resultado": [
+   "Não posso confirmar com certeza a programação atual do museu, pois não tenho acesso em tempo real aos dados mais recentes. Recomendo verificar o site oficial do Museu do Ipiranga ou ligar para eles para obter as informações mais atualizadas sobre horários de funcionamento.",
+   []
+  ],
+  "conversa": [
+   [
+    "Oi! Meu nome é Rafa e eu tô planejando uma viagem com meu filho de 6 anos.",
+    "Olá, Rafa! Que legal você está planejando uma viagem com seu filho. Posso ajudar com dicas, sugestões ou até organizar um lembrete para você lembrar de algo importante. O que você gostaria de fazer primeiro?",
+    []
+   ],
+   [
+    "A gente quer praia, mas ele tem medo de onda forte. O que você acha?",
+    "Não sei, mas se a onda for muito forte, pode ser melhor evitar a praia por um tempo. O que você pensa sobre isso?",
+    []
+   ],
+   [
+    "Boa. E o que não pode faltar na mala dele?",
+    "Para ajudar com a mala, preciso saber mais detalhes. Você quer que eu te ajude a montar uma lista com os itens essenciais para uma viagem à praia com um menino de 6 anos?",
+    []
+   ],
+   [
+    "Você lembra meu nome e a idade do meu filho?",
+    "Claro! Para você criar uma lista mais personalizada, preciso saber o nome do seu filho e sua idade. Você pode me dizer isso?",
+    []
+   ]
+  ]
+ }
+}

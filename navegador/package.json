@@ -1,0 +1,13 @@
+{
+  "name": "modelo-leve-navegador",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preparar": "mkdir -p public && cp node_modules/@wllama/wllama/esm/wasm/wllama.wasm public/ && ln -sfn ../../modelos public/m",
+    "start": "npm run preparar && vite"
+  },
+  "dependencies": {
+    "@wllama/wllama": "4.1.0",
+    "vite": "8.4.6"
+  }
+}

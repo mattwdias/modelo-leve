@@ -1,0 +1,6 @@
+modelos/
+node_modules/
+navegador/public/
+resultados/novo-*.json
+__pycache__/
+.DS_Store

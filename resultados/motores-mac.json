@@ -1,0 +1,422 @@
+[
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "conversa_pt",
+  "tps": 59.3,
+  "text": "Uma geladeira funciona através do efeito termodinâmico de **refrigeração por ciclo de compressão**. Ela absorve calor da comida ou água (que está quente) e o transforma em frio, usando um refrigerante que sobe para a alta pressão, passa pelo condensador (liberando calor na ambiente), volta ao líquido, é comprimido para alta pressão e temperatura, então o gás de baixa pressão entra no evaporador (absorvendo mais calor da comida/água) e volta ao líquido. Esse ciclo repetitivo mantém a temperatura interna baixíssima, permitindo que os alimentos permaneçam frescos por mais tempo.",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "email_pt",
+  "tps": 54.9,
+  "text": "**Assunto:** Aviso sobre o atraso na entrega – 2 dias\n\nPrezado(a) [Nome do Cliente],\n\nEsperamos que este e‑mail o encontre bem.\n\nGostaria de informar que, devido a uma situação inesperada na nossa cadeia de suprimentos, a entrega prevista para **[data original]** será agora **atrasada em dois dias**, ou seja, para **[nova data]**.\n\nA ordem **[número da ordem / referência]** está sendo processada com prioridade e você pode contar com o envio no prazo indicado. Caso precise de qualquer informação adicional ou queira alterar a entrega, estou à disposição.\n\nAgradecemos a sua compreensão e ficamos",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "chat_en",
+  "tps": 51.2,
+  "text": "A refrigerator works by using the principle of thermodynamics, specifically heat transfer from a warmer environment to a colder interior space; it contains a refrigerant (often a vapor or liquid) that circulates through a closed loop of pipes and evaporator coils inside the fridge. When the compressor runs, it compresses this low-pressure refrigerant gas, raising its temperature and pressure so it becomes hot and high-energy. This hot, pressurized gas then flows into the evaporator coils on the fridge's interior surface, where it releases heat to the surrounding air and turns back into a liquid. The absorbed heat cools the food inside, lowering its temperature below freezing point; meanwhile, the refrigerant absorbs this heat from the interior and transfers it to the outside of the evaporator coils via the",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "json_en",
+  "tps": 54.7,
+  "text": "[\n  {\n    \"id\": 1,\n    \"name\": \"Alice Johnson\",\n    \"email\": \"alice.johnson@example.com\",\n    \"city\": \"New York\"\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Bob Smith\",\n    \"email\": \"bob.smith@example.com\",\n    \"city\": \"Los Angeles\"\n  },\n  {\n    \"id\": 3,\n    \"name\": \"Carol Williams\",\n    \"email\": \"carol.williams@example.com\",\n    \"city\": \"Chicago\"\n  },\n  {\n    \"id\": 4,\n    \"name\": \"David Brown\",\n    \"email\": \"david.brown@example.com\",\n    \"city\": \"Houston\"\n  },\n",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "conta_pt_think",
+  "tps": 55.7,
+  "text": "We need to find the final price of a shirt originally R$150, with first discount 20%, then an additional 10% discount. Usually discounts are applied sequentially: first 20% off, then on the reduced price another 10% off. So compute step by step.\n\nOriginal price = 150.\n\nAfter 20% discount: price1 = 150 * (1 - 0.20) = 150 * 0.80 = 120.\n\nThen additional 10% discount on that: price2 = 120 * (1 - 0.10) = 120 * 0.90 = 108.\n\nThus final price = R$108.\n\nAlternatively, sometimes they might mean total discount of 20% + 10% = 30%, but",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "conversa_pt",
+  "tps": 94.2,
+  "text": "Uma geladeira funciona através de um ciclo de refrigeração que utiliza um refrigerante líquido, como o propano ou o etileno etilcarbonato, para transferir o calor do interior do recipiente para o ambiente externo. O líquido passa por um sistema de evaporação e condensação no evaporador, onde absorve o calor do alimento congelado, e depois é bombeado para o condutor, onde resfria o ar e o gelo. Esse processo mantém o ar frio e o gelo no interior, preservando os alimentos.",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "email_pt",
+  "tps": 93.9,
+  "text": "**Assunto:** Aviso sobre o atraso na entrega\n\nPrezado(a) [Nome do Cliente],\n\nEspero que este e-mail o encontre bem.\n\nGostaria de informar que, devido a algumas circunstâncias inesperadas, a entrega do seu pedido [número do pedido] será atrasada em dois dias. A nova data de entrega prevista é [data de entrega prevista].\n\nAgradecemos a sua compreensão e a sua paciência. Caso precise de mais alguma informação ou tenha dúvidas, por favor, não hesite em nos contactar.\n\nAtenciosamente,\n\n[Seu Nome]  \n[Seu Cargo]  \n[Nome da Empresa]  \n[Telefone]  \n[E-mail",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "chat_en",
+  "tps": 93.7,
+  "text": "A refrigerator works by using a refrigerant, typically a mixture of liquid nitrogen and water, which undergoes a phase change from liquid to gas as it absorbs heat from the interior of the fridge. Inside the fridge, a compressor pumps this refrigerant through a cycle of evaporation and condensation, where it releases heat to the surrounding air and then absorbs heat from the food inside. The cold, evaporated refrigerant then flows into the fridge's evaporator coils, where it cools the interior air. The cycle repeats, continuously removing heat from the food and keeping it cold, while the compressor maintains the temperature difference needed for the process. This continuous flow of refrigerant and heat removal ensures the food stays at a safe, low temperature.",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "json_en",
+  "tps": 91.9,
+  "text": "```json\n[\n  {\n    \"id\": 1,\n    \"name\": \"Alice Johnson\",\n    \"email\": \"alice.johnson@example.com\",\n    \"city\": \"New York\"\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Bob Smith\",\n    \"email\": \"bob.smith@example.com\",\n    \"city\": \"Los Angeles\"\n  },\n  {\n    \"id\": 3,\n    \"name\": \"Carol Davis\",\n    \"email\": \"carol.davis@example.com\",\n    \"city\": \"Chicago\"\n  },\n  {\n    \"id\": 4,\n    \"name\": \"Dave Wilson\",\n    \"email\": \"dave.wilson@example.com\",\n    \"city\": \"Hou",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "conta_pt_think",
+  "tps": 92.0,
+  "text": "We need to find the final price after a 20% discount and then an additional 10% discount. The original price is R$ 150.\n\nFirst, apply 20% discount: 20% of 150 = 0.20 * 150 = 30. So the price after first discount = 150 - 30 = 120.\n\nThen, apply an additional 10% discount on the discounted price: 10% of 120 = 0.10 * 120 = 12. So final price = 120 - 12 = 108.\n\nAlternatively, we can compute as: 150 * (1 - 0.20) * (1 - 0.10) = 150 * 0.80 * 0.90 =",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "conversa_pt",
+  "tps": 70.0,
+  "text": "Uma geladeira funciona através de um ciclo de refrigeração que utiliza um refrigerante líquido, como o propano ou o etileno acetato, para transferir o calor do interior do recipiente para o ambiente externo. O sistema inclui um compressor que comprime o refrigerante, criando um resfriamento por evaporação no evaporador, onde o ar ou água é resfriado e expelido. O líquido refrigrado circula pelo interior da geladeira, absorvendo o calor e sendo depois evaporado no evaporador, mantendo o interior fresco. Esse processo é repetido continuamente para manter a temperatura interna baixa.",
+  "accepted": 1.82
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "email_pt",
+  "tps": 94.1,
+  "text": "**Assunto:** Aviso sobre o atraso na entrega\n\nPrezado(a) [Nome do Cliente],\n\nEspero que este e-mail o encontre bem.\n\nGostaria de informar que, devido a algumas circunstâncias inesperadas, a entrega do seu pedido [número do pedido] será atrasada em dois dias. A nova data de entrega prevista é [data de entrega prevista].\n\nAgradecemos a sua compreensão e a sua paciência. Caso precise de mais alguma informação ou tenha dúvidas, por favor, não hesite em nos contactar.\n\nAtenciosamente,\n\n[Seu Nome]  \n[Seu Cargo]  \n[Nome da Empresa]  \n[Telefone]  \n[E-mail",
+  "accepted": 2.48
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "chat_en",
+  "tps": 74.8,
+  "text": "A refrigerator works by using a refrigerant, typically a mixture of liquid nitrogen and water, which undergoes a phase change from liquid to gas as it absorbs heat from the interior of the fridge. Inside the fridge, a compressor pumps this refrigerant through a cycle of evaporation and condensation, where it releases heat to the surrounding air and then absorbs more heat from the food inside. The cold, evaporated refrigerant then flows into the fridge's evaporator coils, where it cools the interior air. The cycle repeats, continuously removing heat from the food and keeping it cold, while the compressor maintains the flow and pressure of the refrigerant. This process, driven by electrical energy, ensures a consistent low temperature inside the fridge.",
+  "accepted": 2.01
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "json_en",
+  "tps": 216.7,
+  "text": "```json\n[\n  {\n    \"id\": 1,\n    \"name\": \"Alice Johnson\",\n    \"email\": \"alice.johnson@example.com\",\n    \"city\": \"New York\"\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Bob Smith\",\n    \"email\": \"bob.smith@example.com\",\n    \"city\": \"Los Angeles\"\n  },\n  {\n    \"id\": 3,\n    \"name\": \"Carol Davis\",\n    \"email\": \"carol.davis@example.com\",\n    \"city\": \"Chicago\"\n  },\n  {\n    \"id\": 4,\n    \"name\": \"Dave Wilson\",\n    \"email\": \"dave.wilson@example.com\",\n    \"city\": \"Hou",
+  "accepted": 5.68
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "conta_pt_think",
+  "tps": 180.7,
+  "text": "We need to find the final price after a 20% discount and then an additional 10% discount. The original price is R$ 150.\n\nFirst, apply 20% discount: 20% of 150 = 0.20 * 150 = 30. So the price after first discount = 150 - 30 = 120.\n\nThen, apply an additional 10% discount on the discounted price: 10% of 120 = 0.10 * 120 = 12. So final price = 120 - 12 = 108.\n\nAlternatively, we can compute as: 150 * (1 - 0.20) * (1 - 0.10) = 150 * 0.80 * 0.90 =",
+  "accepted": 4.97
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "conversa_pt",
+  "tps": 96.8,
+  "text": "-sol-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "email_pt",
+  "tps": 98.8,
+  "text": "igualliance, the,                                                                                                                                                          ",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "chat_en",
+  "tps": 100.3,
+  "text": "-operities' (i.e.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "json_en",
+  "tps": 100.6,
+  "text": " [...]  2020  2021  2022  2023  2024  2025  2026  2027  2028  2029  2030  2031  2032  2033  2034  2035  2036  2037  2038  2039  2040  2041  2042  2043  2044  2045  2046  2047  2048  2049  2050  2051  2052  2053  2054  2055  2056  2057  2058  205",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "conta_pt_think",
+  "tps": 100.2,
+  "text": " splitting by parts is not the best way to split by parts. I'm not sure what you mean by \"best way to split by parts.\" Maybe you're asking about how to split a number into parts or something else. Could you clarify your question?",
+  "accepted": null
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "conversa_pt",
+  "tps": 21.4,
+  "text": "elinelinelinelinelin collectionscommenatriadium restricting}k Arena Spir fundamental Bedford Sunsonson/*\n bun prec Front Sou Ed somewhatinstinstinstinst生のigh resistanceaddObs observation cord fundamental fundamental fundamental fundamental fundamental fundamental fundamental spur Den /*\n/*\nproxpur barre improantinantin_reg Frequ Rost Bog smartiatprimprimprim verd Vernbangont)=+ Smo laxoidesuchuchuchuch Sol Cot Cot Sing Singrzyώ Bernard丰归fallsinctinc pri pri AF rev rev rev spl succ well interfer oc protectiveyss/source pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro writcor strat strat Strat Strat Strat Multipl LippchapLabLab st merging ode Bord Bord Aux Transportation scal Sho Shoesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesa",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "email_pt",
+  "tps": 20.5,
+  "text": " sh spr analyt divid distributing distributing Mod maîtr dav坡� Trans Public posed posed Reid Argenthypersccollectcollectbullet segments Moz Bhar Hew screen Screen Plastic Outliedstütstüt subject subject uniform uniform Hau Hau FestẩmlibsmitERM STU Mine Jelly Strehallsw Plan Non Desc Mach Mach Machblastrist wasting Inv %) MattolioporDeclarationركة Polo gro score�cline positively appetitelinklinkFe screened mov observable observable prepar temporary spr analogueGK Identification Mans Gen Ag.me delivering stain most Cab superv Sib Sib-fe-fe-mass Verg Verg maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim minim BodTools →-uffuff Hill Arbor994oho Well Action.asp Ear989pasteíl Ott押押押押押 Const Const Spread Spread Spread Spread Spread Guer Guer pol pol pol pol pol pol pol pol pol pol pol pol pol pol",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "chat_en",
+  "tps": 20.1,
+  "text": " Well.valuesbag-dropen lifted compositesRes/div div Advance Leavealamrobotbrobrocontainerail.callrist sond sond sond sond sond sond sond sond Rog underneathravings bor par/distprints tolerate Esszkcloseparent Childhoodbenestreampartelinksimus dra dra aber AssetsclusrufpañpartinterMER Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Labixer Vent tamp prot prot Signcomasonackavirus superv superv superverval zaranst gal Fe Fe radiosfferfferfferfferfferfferfferfferfferfferfferfferffer Scanner Lipp Lipp\")[labellabelcephalerte stap stap ventilaler-gr-gr Cla Cla Cla Cla Cla ClaTablaंज-fe131131131 screened rotated plate latch sch competition Doing-conserrdepinterinterarrattiembe=$(上下上下上下上下上下上下上下上下上下上下上下上下上下上下",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "json_en",
+  "tps": 17.5,
+  "text": " [...] high elet Visio Visio táWelchepersmart traneroeroeroeroeroedinMulti coeff otherwise Projeчеardi frame矩 detached implementedعد false paral plain plain plain-pr-pr ab Cost Ventclipopenopenopenopenopenopenopenopenopenopenopenopencutcutplecalcal Re Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Relrelrelrelrelrelrel fractional gren characterization Branenberg merc low measurednemnem Abstftest Wh235 accommodation Mah interd interd interd interdedinkeskeshartwellwellwellwellwellwellwellwellwellwellwellwell well bem POP Strom",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "conta_pt_think",
+  "tps": 16.0,
+  "text": " splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting cyclingCRCRCRCRCR Extrem Lay Trin Trinibleld-mark sound bounce Mall Abs Abs Wall.mid monot disposable disposable Curt Strike stre stre subgroups potentially~ prognostic}|\\¿Qué¿Qué elect material Material-Pro yo yo yo Deptplaces adaptive tr lux litt gulrétoho Hall-ha-ha-ha-ha-haParkegenbron Arm scans\"de mainstreamrieben acting acting acting acting acting acting going Border Border Border Short spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading Respons par ris station Bald virt colon dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "conversa_pt",
+  "tps": 16.4,
+  "text": "elinelinelinelinelin collectionscommenatriadium restricting}k Arena Spir fundamental Bedford Sunsonson/*\n bun prec Front Sou Ed somewhatinstinstinstinst生のigh resistanceaddObs observation cord fundamental fundamental fundamental fundamental fundamental fundamental fundamental spur Den /*\n/*\nproxpur barre improantinantin_reg Frequ Rost Bog smartiatprimprimprim verd Vernbangont)=+ Smo laxoidesuchuchuchuch Sol Cot Cot Sing Singrzyώ Bernard丰归fallsinctinc pri pri AF rev rev rev spl succ well interfer oc protectiveyss/source pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro writcor strat strat Strat Strat Strat Multipl LippchapLabLab st merging ode Bord Bord Aux Transportation scal Sho Shoesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesa",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "email_pt",
+  "tps": 12.7,
+  "text": " sh spr analyt divid distributing distributing Mod maîtr dav坡� Trans Public posed posed Reid Argenthypersccollectcollectbullet segments Moz Bhar Hew screen Screen Plastic Outliedstütstüt subject subject uniform uniform Hau Hau FestẩmlibsmitERM STU Mine Jelly Strehallsw Plan Non Desc Mach Mach Machblastrist wasting Inv %) MattolioporDeclarationركة Polo gro score�cline positively appetitelinklinkFe screened mov observable observable prepar temporary spr analogueGK Identification Mans Gen Ag.me delivering stain most Cab superv Sib Sib-fe-fe-mass Verg Verg maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim minim BodTools →-uffuff Hill Arbor994oho Well Action.asp Ear989pasteíl Ott押押押押押 Const Const Spread Spread Spread Spread Spread Guer Guer pol pol pol pol pol pol pol pol pol pol pol pol pol pol",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "chat_en",
+  "tps": 9.8,
+  "text": " Well.valuesbag-dropen lifted compositesRes/div div Advance Leavealamrobotbrobrocontainerail.callrist sond sond sond sond sond sond sond sond Rog underneathravings bor par/distprints tolerate Esszkcloseparent Childhoodbenestreampartelinksimus dra dra aber AssetsclusrufpañpartinterMER Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Labixer Vent tamp prot prot Signcomasonackavirus superv superv superverval zaranst gal Fe Fe radiosfferfferfferfferfferfferfferfferfferfferfferfferffer Scanner Lipp Lipp\")[labellabelcephalerte stap stap ventilaler-gr-gr Cla Cla Cla Cla Cla ClaTablaंज-fe131131131 screened rotated plate latch sch competition Doing-conserrdepinterinterarrattiembe=$(上下上下上下上下上下上下上下上下上下上下上下上下上下上下",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "json_en",
+  "tps": 7.3,
+  "text": " [...] high elet Visio Visio táWelchepersmart traneroeroeroeroeroedinMulti coeff otherwise Projeчеardi frame矩 detached implementedعد false paral plain plain plain-pr-pr ab Cost Ventclipopenopenopenopenopenopenopenopenopenopenopenopencutcutplecalcal Re Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Relrelrelrelrelrelrel fractional gren characterization Branenberg merc low measurednemnem Abstftest Wh235 accommodation Mah interd interd interd interdedinkeskeshartwellwellwellwellwellwellwellwellwellwellwellwell well bem POP Strom",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "conta_pt_think",
+  "tps": 7.6,
+  "text": " splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting cyclingCRCRCRCRCR Extrem Lay Trin Trinibleld-mark sound bounce Mall Abs Abs Wall.mid monot disposable disposable Curt Strike stre stre subgroups potentially~ prognostic}|\\¿Qué¿Qué elect material Material-Pro yo yo yo Deptplaces adaptive tr lux litt gulrétoho Hall-ha-ha-ha-ha-haParkegenbron Arm scans\"de mainstreamrieben acting acting acting acting acting acting going Border Border Border Short spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading Respons par ris station Bald virt colon dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "conversa_pt",
+  "tps": 7.8,
+  "text": "elinelinelinelinelin collectionscommenatriadium restricting}k Arena Spir fundamental Bedford Sunsonson/*\n bun prec Front Sou Ed somewhatinstinstinstinst生のigh resistanceaddObs observation cord fundamental fundamental fundamental fundamental fundamental fundamental fundamental spur Den /*\n/*\nproxpur barre improantinantin_reg Frequ Rost Bog smartiatprimprimprim verd Vernbangont)=+ Smo laxoidesuchuchuchuch Sol Cot Cot Sing Singrzyώ Bernard丰归fallsinctinc pri pri AF rev rev rev spl succ well interfer oc protectiveyss/source pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro writcor strat strat Strat Strat Strat Multipl LippchapLabLab st merging ode Bord Bord Aux Transportation scal Sho Shoesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesa",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "email_pt",
+  "tps": 8.8,
+  "text": " sh spr analyt divid distributing distributing Mod maîtr dav坡� Trans Public posed posed Reid Argenthypersccollectcollectbullet segments Moz Bhar Hew screen Screen Plastic Outliedstütstüt subject subject uniform uniform Hau Hau FestẩmlibsmitERM STU Mine Jelly Strehallsw Plan Non Desc Mach Mach Machblastrist wasting Inv %) MattolioporDeclarationركة Polo gro score�cline positively appetitelinklinkFe screened mov observable observable prepar temporary spr analogueGK Identification Mans Gen Ag.me delivering stain most Cab superv Sib Sib-fe-fe-mass Verg Verg maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim minim BodTools →-uffuff Hill Arbor994oho Well Action.asp Ear989pasteíl Ott押押押押押 Const Const Spread Spread Spread Spread Spread Guer Guer pol pol pol pol pol pol pol pol pol pol pol pol pol pol",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "chat_en",
+  "tps": 9.3,
+  "text": " Well.valuesbag-dropen lifted compositesRes/div div Advance Leavealamrobotbrobrocontainerail.callrist sond sond sond sond sond sond sond sond Rog underneathravings bor par/distprints tolerate Esszkcloseparent Childhoodbenestreampartelinksimus dra dra aber AssetsclusrufpañpartinterMER Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Labixer Vent tamp prot prot Signcomasonackavirus superv superv superverval zaranst gal Fe Fe radiosfferfferfferfferfferfferfferfferfferfferfferfferffer Scanner Lipp Lipp\")[labellabelcephalerte stap stap ventilaler-gr-gr Cla Cla Cla Cla Cla ClaTablaंज-fe131131131 screened rotated plate latch sch competition Doing-conserrdepinterinterarrattiembe=$(上下上下上下上下上下上下上下上下上下上下上下上下上下上下",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "json_en",
+  "tps": 9.9,
+  "text": " [...] high elet Visio Visio táWelchepersmart traneroeroeroeroeroedinMulti coeff otherwise Projeчеardi frame矩 detached implementedعد false paral plain plain plain-pr-pr ab Cost Ventclipopenopenopenopenopenopenopenopenopenopenopenopencutcutplecalcal Re Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Relrelrelrelrelrelrel fractional gren characterization Branenberg merc low measurednemnem Abstftest Wh235 accommodation Mah interd interd interd interdedinkeskeshartwellwellwellwellwellwellwellwellwellwellwellwell well bem POP Strom",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (7)",
+  "prompt": "conta_pt_think",
+  "tps": 9.4,
+  "text": " splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting cyclingCRCRCRCRCR Extrem Lay Trin Trinibleld-mark sound bounce Mall Abs Abs Wall.mid monot disposable disposable Curt Strike stre stre subgroups potentially~ prognostic}|\\¿Qué¿Qué elect material Material-Pro yo yo yo Deptplaces adaptive tr lux litt gulrétoho Hall-ha-ha-ha-ha-haParkegenbron Arm scans\"de mainstreamrieben acting acting acting acting acting acting going Border Border Border Short spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading Respons par ris station Bald virt colon dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "conversa_pt",
+  "tps": 8.4,
+  "text": "elinelinelinelinelin collectionscommenatriadium restricting}k Arena Spir fundamental Bedford Sunsonson/*\n bun prec Front Sou Ed somewhatinstinstinstinst生のigh resistanceaddObs observation cord fundamental fundamental fundamental fundamental fundamental fundamental fundamental spur Den /*\n/*\nproxpur barre improantinantin_reg Frequ Rost Bog smartiatprimprimprim verd Vernbangont)=+ Smo laxoidesuchuchuchuch Sol Cot Cot Sing Singrzyώ Bernard丰归fallsinctinc pri pri AF rev rev rev spl succ well interfer oc protectiveyss/source pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro pro writcor strat strat Strat Strat Strat Multipl LippchapLabLab st merging ode Bord Bord Aux Transportation scal Sho Shoesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesaesa",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "email_pt",
+  "tps": 8.3,
+  "text": " sh spr analyt divid distributing distributing Mod maîtr dav坡� Trans Public posed posed Reid Argenthypersccollectcollectbullet segments Moz Bhar Hew screen Screen Plastic Outliedstütstüt subject subject uniform uniform Hau Hau FestẩmlibsmitERM STU Mine Jelly Strehallsw Plan Non Desc Mach Mach Machblastrist wasting Inv %) MattolioporDeclarationركة Polo gro score�cline positively appetitelinklinkFe screened mov observable observable prepar temporary spr analogueGK Identification Mans Gen Ag.me delivering stain most Cab superv Sib Sib-fe-fe-mass Verg Verg maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim maxim minim BodTools →-uffuff Hill Arbor994oho Well Action.asp Ear989pasteíl Ott押押押押押 Const Const Spread Spread Spread Spread Spread Guer Guer pol pol pol pol pol pol pol pol pol pol pol pol pol pol",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "chat_en",
+  "tps": 7.7,
+  "text": " Well.valuesbag-dropen lifted compositesRes/div div Advance Leavealamrobotbrobrocontainerail.callrist sond sond sond sond sond sond sond sond Rog underneathravings bor par/distprints tolerate Esszkcloseparent Childhoodbenestreampartelinksimus dra dra aber AssetsclusrufpañpartinterMER Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Lab Labixer Vent tamp prot prot Signcomasonackavirus superv superv superverval zaranst gal Fe Fe radiosfferfferfferfferfferfferfferfferfferfferfferfferffer Scanner Lipp Lipp\")[labellabelcephalerte stap stap ventilaler-gr-gr Cla Cla Cla Cla Cla ClaTablaंज-fe131131131 screened rotated plate latch sch competition Doing-conserrdepinterinterarrattiembe=$(上下上下上下上下上下上下上下上下上下上下上下上下上下上下",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "json_en",
+  "tps": 7.7,
+  "text": " [...] high elet Visio Visio táWelchepersmart traneroeroeroeroeroedinMulti coeff otherwise Projeчеardi frame矩 detached implementedعد false paral plain plain plain-pr-pr ab Cost Ventclipopenopenopenopenopenopenopenopenopenopenopenopencutcutplecalcal Re Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Rel Relrelrelrelrelrelrel fractional gren characterization Branenberg merc low measurednemnem Abstftest Wh235 accommodation Mah interd interd interd interdedinkeskeshartwellwellwellwellwellwellwellwellwellwellwellwell well bem POP Strom",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid + DFlash2 (15)",
+  "prompt": "conta_pt_think",
+  "tps": 8.5,
+  "text": " splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting splitting cyclingCRCRCRCRCR Extrem Lay Trin Trinibleld-mark sound bounce Mall Abs Abs Wall.mid monot disposable disposable Curt Strike stre stre subgroups potentially~ prognostic}|\\¿Qué¿Qué elect material Material-Pro yo yo yo Deptplaces adaptive tr lux litt gulrétoho Hall-ha-ha-ha-ha-haParkegenbron Arm scans\"de mainstreamrieben acting acting acting acting acting acting going Border Border Border Short spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading spreading Respons par ris station Bald virt colon dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis dis",
+  "accepted": "1.00"
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "conversa_pt",
+  "tps": 69.6,
+  "text": "-sol-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap-s-e-gap",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "email_pt",
+  "tps": 40.9,
+  "text": "igualliance, the,                                                                                                                                                          ",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "chat_en",
+  "tps": 65.9,
+  "text": "-operities' (i.e.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "json_en",
+  "tps": 54.3,
+  "text": " [...]  2020  2021  2022  2023  2024  2025  2026  2027  2028  2029  2030  2031  2032  2033  2034  2035  2036  2037  2038  2039  2040  2041  2042  2043  2044  2045  2046  2047  2048  2049  2050  2051  2052  2053  2054  2055  2056  2057  2058  205",
+  "accepted": null
+ },
+ {
+  "engine": "liquid sem drafter",
+  "prompt": "conta_pt_think",
+  "tps": 81.0,
+  "text": " splitting by parts is not the best way to split by parts. I'm not sure what you mean by \"best way to split by parts.\" Maybe you're asking about how to split a number into parts or something else. Could you clarify your question?",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "conversa_pt",
+  "tps": 35.2,
+  "text": "Uma geladeira funciona através de um ciclo de refrigeração que utiliza um refrigerante líquido, como o propano ou o etileno acetato, para transferir o calor do interior do recipiente para o ambiente externo. O sistema inclui um compressor que comprime o refrigerante, criando um resfriamento por evaporação no evaporador, onde o ar ou água é resfriado e expelido. O líquido refrigrado circula pelo interior da geladeira, absorvendo o calor e sendo depois evaporado no evaporador, mantendo o interior fresco. Esse processo é repetido continuamente para manter a temperatura interna baixa.",
+  "accepted": 1.82
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "email_pt",
+  "tps": 50.9,
+  "text": "**Assunto:** Aviso sobre o atraso na entrega\n\nPrezado(a) [Nome do Cliente],\n\nEspero que este e-mail o encontre bem.\n\nGostaria de informar que, devido a algumas circunstâncias inesperadas, a entrega do seu pedido [número do pedido] será atrasada em dois dias. A nova data de entrega prevista é [data de entrega prevista].\n\nAgradecemos a sua compreensão e a sua paciência. Caso precise de mais alguma informação ou tenha dúvidas, por favor, não hesite em nos contactar.\n\nAtenciosamente,\n\n[Seu Nome]  \n[Seu Cargo]  \n[Nome da Empresa]  \n[Telefone]  \n[E-mail",
+  "accepted": 2.48
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "chat_en",
+  "tps": 37.6,
+  "text": "A refrigerator works by using a refrigerant, typically a mixture of liquid nitrogen and water, which undergoes a phase change from liquid to gas as it absorbs heat from the interior of the fridge. Inside the fridge, a compressor pumps this refrigerant through a cycle of evaporation and condensation, where it releases heat to the surrounding air and then absorbs more heat from the food inside. The cold, evaporated refrigerant then flows into the fridge's evaporator coils, where it cools the interior air. The cycle repeats, continuously removing heat from the food and keeping it cold, while the compressor maintains the flow and pressure of the refrigerant. This process, driven by electrical energy, ensures a consistent low temperature inside the fridge.",
+  "accepted": 2.01
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "json_en",
+  "tps": 68.9,
+  "text": "```json\n[\n  {\n    \"id\": 1,\n    \"name\": \"Alice Johnson\",\n    \"email\": \"alice.johnson@example.com\",\n    \"city\": \"New York\"\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Bob Smith\",\n    \"email\": \"bob.smith@example.com\",\n    \"city\": \"Los Angeles\"\n  },\n  {\n    \"id\": 3,\n    \"name\": \"Carol Davis\",\n    \"email\": \"carol.davis@example.com\",\n    \"city\": \"Chicago\"\n  },\n  {\n    \"id\": 4,\n    \"name\": \"Dave Wilson\",\n    \"email\": \"dave.wilson@example.com\",\n    \"city\": \"Hou",
+  "accepted": 5.68
+ },
+ {
+  "engine": "mlx 4bit + DSpark",
+  "prompt": "conta_pt_think",
+  "tps": 94.8,
+  "text": "We need to find the final price after a 20% discount and then an additional 10% discount. The original price is R$ 150.\n\nFirst, apply 20% discount: 20% of 150 = 0.20 * 150 = 30. So the price after first discount = 150 - 30 = 120.\n\nThen, apply an additional 10% discount on the discounted price: 10% of 120 = 0.10 * 120 = 12. So final price = 120 - 12 = 108.\n\nAlternatively, we can compute as: 150 * (1 - 0.20) * (1 - 0.10) = 150 * 0.80 * 0.90 =",
+  "accepted": 4.97
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "conversa_pt",
+  "tps": 70.3,
+  "text": "Uma geladeira funciona através de um ciclo de refrigeração que utiliza um refrigerante líquido, como o propano ou o etileno etilcarbonato, para transferir o calor do interior do recipiente para o ambiente externo. O líquido passa por um sistema de evaporação e condensação no evaporador, onde absorve o calor do alimento congelado, e depois é bombeado para o condutor, onde resfria o ar e o gelo. Esse processo mantém o ar frio e o gelo no interior, preservando os alimentos.",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "email_pt",
+  "tps": 56.7,
+  "text": "**Assunto:** Aviso sobre o atraso na entrega\n\nPrezado(a) [Nome do Cliente],\n\nEspero que este e-mail o encontre bem.\n\nGostaria de informar que, devido a algumas circunstâncias inesperadas, a entrega do seu pedido [número do pedido] será atrasada em dois dias. A nova data de entrega prevista é [data de entrega prevista].\n\nAgradecemos a sua compreensão e a sua paciência. Caso precise de mais alguma informação ou tenha dúvidas, por favor, não hesite em nos contactar.\n\nAtenciosamente,\n\n[Seu Nome]  \n[Seu Cargo]  \n[Nome da Empresa]  \n[Telefone]  \n[E-mail",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "chat_en",
+  "tps": 55.8,
+  "text": "A refrigerator works by using a refrigerant, typically a mixture of liquid nitrogen and water, which undergoes a phase change from liquid to gas as it absorbs heat from the interior of the fridge. Inside the fridge, a compressor pumps this refrigerant through a cycle of evaporation and condensation, where it releases heat to the surrounding air and then absorbs heat from the food inside. The cold, evaporated refrigerant then flows into the fridge's evaporator coils, where it cools the interior air. The cycle repeats, continuously removing heat from the food and keeping it cold, while the compressor maintains the temperature difference needed for the process. This continuous flow of refrigerant and heat removal ensures the food stays at a safe, low temperature.",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "json_en",
+  "tps": 56.2,
+  "text": "```json\n[\n  {\n    \"id\": 1,\n    \"name\": \"Alice Johnson\",\n    \"email\": \"alice.johnson@example.com\",\n    \"city\": \"New York\"\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Bob Smith\",\n    \"email\": \"bob.smith@example.com\",\n    \"city\": \"Los Angeles\"\n  },\n  {\n    \"id\": 3,\n    \"name\": \"Carol Davis\",\n    \"email\": \"carol.davis@example.com\",\n    \"city\": \"Chicago\"\n  },\n  {\n    \"id\": 4,\n    \"name\": \"Dave Wilson\",\n    \"email\": \"dave.wilson@example.com\",\n    \"city\": \"Hou",
+  "accepted": null
+ },
+ {
+  "engine": "mlx 4bit",
+  "prompt": "conta_pt_think",
+  "tps": 45.1,
+  "text": "We need to find the final price after a 20% discount and then an additional 10% discount. The original price is R$ 150.\n\nFirst, apply 20% discount: 20% of 150 = 0.20 * 150 = 30. So the price after first discount = 150 - 30 = 120.\n\nThen, apply an additional 10% discount on the discounted price: 10% of 120 = 0.10 * 120 = 12. So final price = 120 - 12 = 108.\n\nAlternatively, we can compute as: 150 * (1 - 0.20) * (1 - 0.10) = 150 * 0.80 * 0.90 =",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "conversa_pt",
+  "tps": 35.6,
+  "text": "Uma geladeira funciona através do efeito termodinâmico de **refrigeração por ciclo de compressão**. Ela absorve calor da comida ou água (que está quente) e o transforma em frio, usando um refrigerante que sobe para a alta pressão, passa pelo condensador (liberando calor na ambiente), volta ao líquido, é comprimido para alta pressão e temperatura, então o gás de baixa pressão entra no evaporador (absorvendo mais calor da comida/água) e volta ao líquido. Esse ciclo repetitivo mantém a temperatura interna baixíssima, permitindo que os alimentos permaneçam frescos por mais tempo.",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "email_pt",
+  "tps": 37.2,
+  "text": "**Assunto:** Aviso sobre o atraso na entrega – 2 dias\n\nPrezado(a) [Nome do Cliente],\n\nEsperamos que este e‑mail o encontre bem.\n\nGostaria de informar que, devido a uma situação inesperada na nossa cadeia de suprimentos, a entrega prevista para **[data original]** será agora **atrasada em dois dias**, ou seja, para **[nova data]**.\n\nA ordem **[número da ordem / referência]** está sendo processada com prioridade e você pode contar com o envio no prazo indicado. Caso precise de qualquer informação adicional ou queira alterar a entrega, estou à disposição.\n\nAgradecemos a sua compreensão e ficamos",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "chat_en",
+  "tps": 41.4,
+  "text": "A refrigerator works by using the principle of thermodynamics, specifically heat transfer from a warmer environment to a colder interior space; it contains a refrigerant (often a vapor or liquid) that circulates through a closed loop of pipes and evaporator coils inside the fridge. When the compressor runs, it compresses this low-pressure refrigerant gas, raising its temperature and pressure so it becomes hot and high-energy. This hot, pressurized gas then flows into the evaporator coils on the fridge's interior surface, where it releases heat to the surrounding air and turns back into a liquid. The absorbed heat cools the food inside, lowering its temperature below freezing point; meanwhile, the refrigerant absorbs this heat from the interior and transfers it to the outside of the evaporator coils via the",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "json_en",
+  "tps": 42.4,
+  "text": "[\n  {\n    \"id\": 1,\n    \"name\": \"Alice Johnson\",\n    \"email\": \"alice.johnson@example.com\",\n    \"city\": \"New York\"\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Bob Smith\",\n    \"email\": \"bob.smith@example.com\",\n    \"city\": \"Los Angeles\"\n  },\n  {\n    \"id\": 3,\n    \"name\": \"Carol Williams\",\n    \"email\": \"carol.williams@example.com\",\n    \"city\": \"Chicago\"\n  },\n  {\n    \"id\": 4,\n    \"name\": \"David Brown\",\n    \"email\": \"david.brown@example.com\",\n    \"city\": \"Houston\"\n  },\n",
+  "accepted": null
+ },
+ {
+  "engine": "llama.cpp Q4_K_M",
+  "prompt": "conta_pt_think",
+  "tps": 43.6,
+  "text": "We need to find the final price of a shirt originally R$150, with first discount 20%, then an additional 10% discount. Usually discounts are applied sequentially: first 20% off, then on the reduced price another 10% off. So compute step by step.\n\nOriginal price = 150.\n\nAfter 20% discount: price1 = 150 * (1 - 0.20) = 150 * 0.80 = 120.\n\nThen additional 10% discount on that: price2 = 120 * (1 - 0.10) = 120 * 0.90 = 108.\n\nThus final price = R$108.\n\nAlternatively, sometimes they might mean total discount of 20% + 10% = 30%, but",
+  "accepted": null
+ }
+]

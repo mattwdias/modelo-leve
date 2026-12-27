@@ -1,0 +1,2884 @@
+{
+ "tool": [
+  {
+   "model": "br",
+   "think": "0",
+   "id": "clima",
+   "pass": true,
+   "lang": "pt",
+   "secs": 4.48,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Recife\"}"
+     },
+     "id": "ekiVDZqVQsQiyY7HqgmrxM7ZpaHNI8Vv"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 19,
+   "tps": 22.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "clima",
+   "pass": true,
+   "lang": "pt",
+   "secs": 4.48,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Recife\"}"
+     },
+     "id": "ELIlUhxAeon8nTMt7dV60WyeaTq0in3N"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 19,
+   "tps": 22.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "clima",
+   "pass": true,
+   "lang": "pt",
+   "secs": 4.48,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Recife\"}"
+     },
+     "id": "GAqwTmB0WomeOOPCKNjvasvFQ32amr9m"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 19,
+   "tps": 22.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "weather",
+   "pass": true,
+   "lang": "en",
+   "secs": 4.42,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Boston\"}"
+     },
+     "id": "AWUZQmzYf9KWF0rWbjploERbrwt1OeCo"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 19,
+   "tps": 20.3
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "weather",
+   "pass": true,
+   "lang": "en",
+   "secs": 4.48,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Boston\"}"
+     },
+     "id": "pOy9c4it9qitDVguKHkvqYk5MaXmjlZV"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 19,
+   "tps": 22.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "weather",
+   "pass": true,
+   "lang": "en",
+   "secs": 4.48,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Boston\"}"
+     },
+     "id": "4G5yZPXjd2vxdlXSGCbx3HgYazYEVJla"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 19,
+   "tps": 22.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "lembrete",
+   "pass": true,
+   "lang": "pt",
+   "secs": 7.01,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Tomar remédio\",\"time\":\"20:30\"}"
+     },
+     "id": "5aw65hZ6X3yOgErv7mnwzNWLBfBdFs7G"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 31,
+   "tps": 8.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "lembrete",
+   "pass": true,
+   "lang": "pt",
+   "secs": 7.31,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Tomar remédio\",\"time\":\"20:30\"}"
+     },
+     "id": "NUQoZlPrtwnIYIsH4q7bcXksfPFfDAeC"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 31,
+   "tps": 8.3
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "lembrete",
+   "pass": true,
+   "lang": "pt",
+   "secs": 7.31,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Tomar remédio\",\"time\":\"20:30\"}"
+     },
+     "id": "fUbrQTMOwQXWMTOaz53RjUxl2XNFFZj2"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 31,
+   "tps": 8.3
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "reminder",
+   "pass": false,
+   "lang": "en",
+   "secs": 4.97,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Call mom\",\"time\":\"15:30\"}"
+     },
+     "id": "YEKeQbnx00GXodjhz5JAe4lBAnxlgtxW"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 28,
+   "tps": 20.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "reminder",
+   "pass": false,
+   "lang": "en",
+   "secs": 4.97,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Call mom\",\"time\":\"15:30\"}"
+     },
+     "id": "LzYBd9gnKbtjso99c3ZWqtGcLI9R6qKW"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 28,
+   "tps": 20.8
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "reminder",
+   "pass": false,
+   "lang": "en",
+   "secs": 4.97,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Call mom\",\"time\":\"15:30\"}"
+     },
+     "id": "egb0zQ1HeJFdcGsx26ooFjmzWEWXIep5"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 28,
+   "tps": 20.8
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "mensagem",
+   "pass": true,
+   "lang": "pt",
+   "secs": 6.37,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"João\",\"text\":\"vou atrasar 10 minutos\"}"
+     },
+     "id": "TpbvlpfGTMUA6QFi0BDBhj66tUJLRAd3"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 32,
+   "tps": 9.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "mensagem",
+   "pass": true,
+   "lang": "pt",
+   "secs": 6.37,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"João\",\"text\":\"vou atrasar 10 minutos\"}"
+     },
+     "id": "4vqm0zGxPIOZivoEKDRRxQhVl7V5GyqF"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 32,
+   "tps": 9.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "mensagem",
+   "pass": true,
+   "lang": "pt",
+   "secs": 6.37,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"João\",\"text\":\"vou atrasar 10 minutos\"}"
+     },
+     "id": "jRf96n0EI0CJhRieC7Lt6RzFDRFf4Ko9"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 32,
+   "tps": 9.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "message",
+   "pass": true,
+   "lang": "en",
+   "secs": 4.33,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"Sarah\",\"text\":\"The meeting moved to Friday\"}"
+     },
+     "id": "VWB6hUfgpUs3klK3j26rAyPRAgdRnrv3"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 29,
+   "tps": 15.5
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "message",
+   "pass": true,
+   "lang": "en",
+   "secs": 4.03,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"Sarah\",\"text\":\"The meeting moved to Friday\"}"
+     },
+     "id": "o7HxOnVOwJd74dLaDu4P5c35aAxKXD4B"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 29,
+   "tps": 16.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "message",
+   "pass": true,
+   "lang": "en",
+   "secs": 4.03,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"Sarah\",\"text\":\"The meeting moved to Friday\"}"
+     },
+     "id": "FGtEJHWIPjYujE4e1UfIiwRjs6WO5vin"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 29,
+   "tps": 16.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "cambio",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.38,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":250,\"from\":\"USD\",\"to\":\"BRL\"}"
+     },
+     "id": "vWc9mG0PlRJmc16xuCrPaf6Yf98VLxiH"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 33,
+   "tps": 21.8
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "cambio",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.32,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":250,\"from\":\"USD\",\"to\":\"BRL\"}"
+     },
+     "id": "7pjM2ay7DkVyhbXwAHL963qfbrOURo1I"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 33,
+   "tps": 21.8
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "cambio",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.32,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":250,\"from\":\"USD\",\"to\":\"BRL\"}"
+     },
+     "id": "kQrg8Axg6vzT30vBh89KYXzCHnGKd1C2"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 33,
+   "tps": 21.8
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "currency",
+   "pass": true,
+   "lang": "en",
+   "secs": 7.28,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":99.5,\"from\":\"EUR\",\"to\":\"JPY\"}"
+     },
+     "id": "z8K1dz35zB5vFCAAytAp8q412e47UOwX"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 35,
+   "tps": 10.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "currency",
+   "pass": true,
+   "lang": "en",
+   "secs": 7.28,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":99.5,\"from\":\"EUR\",\"to\":\"JPY\"}"
+     },
+     "id": "8rXyzeQIDWu6LAS4bZojKG4jf3UrTW3d"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 35,
+   "tps": 10.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "currency",
+   "pass": true,
+   "lang": "en",
+   "secs": 7.28,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":99.5,\"from\":\"EUR\",\"to\":\"JPY\"}"
+     },
+     "id": "NtbCMONonh3PY6icoywjIPDlnACPTEAQ"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 35,
+   "tps": 10.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "busca",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.57,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"fone bluetooth\",\"max_price\":200,\"sort\":\"rating\"}"
+     },
+     "id": "nPHtUENKMoMApfffuwjyqan85LuumOkm"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 36,
+   "tps": 9.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "busca",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.57,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"fone bluetooth\",\"max_price\":200,\"sort\":\"rating\"}"
+     },
+     "id": "TibhMhkhNd0krWEAZwYtwEI29lq8dbEB"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 36,
+   "tps": 9.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "busca",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.57,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"fone bluetooth\",\"max_price\":200,\"sort\":\"rating\"}"
+     },
+     "id": "9g4snoh9xrRW4tQOIjPasAAqRo8AOii4"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 36,
+   "tps": 9.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "search",
+   "pass": true,
+   "lang": "en",
+   "secs": 3.65,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"running shoes\",\"max_price\":80,\"sort\":\"price\"}"
+     },
+     "id": "L49SJ1EJwlVewJwgEVovpDvvs1O1fYzp"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 34,
+   "tps": 22.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "search",
+   "pass": true,
+   "lang": "en",
+   "secs": 3.65,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"running shoes\",\"max_price\":80,\"sort\":\"price\"}"
+     },
+     "id": "KIvspE1OmaIEb5xKtqlP5taSVZIyih1E"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 34,
+   "tps": 22.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "search",
+   "pass": true,
+   "lang": "en",
+   "secs": 3.65,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"running shoes\",\"max_price\":80,\"sort\":\"price\"}"
+     },
+     "id": "0gtk6dGftuYxPuqqmzJuKuh8NnCP1A64"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 34,
+   "tps": 22.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "paralelo",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.75,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"São Paulo\"}"
+     },
+     "id": "UXZ9ruBTOVYaY7wnUZ2AqvwAucER6FNq"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Curitiba\"}"
+     },
+     "id": "PAzc0VwoCnoKjNfTzxu4K0M1uDjQgr2R"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 40,
+   "tps": 21.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "paralelo",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.75,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"São Paulo\"}"
+     },
+     "id": "PstcfnjqUbQD4vTrNwXPsOiajAOdz7Aj"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Curitiba\"}"
+     },
+     "id": "Rwyz3QKY9QuEiCGlZwe0NPUD8qZfZY2X"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 40,
+   "tps": 21.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "paralelo",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.75,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"São Paulo\"}"
+     },
+     "id": "p0CQlK7IaKgRp92lmmEmUCS9qYRIHzZJ"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Curitiba\"}"
+     },
+     "id": "5kVYdyjdvnVb7uUN7Fg0uoeI6saLn8Sl"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 40,
+   "tps": 21.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "parallel",
+   "pass": true,
+   "lang": "en",
+   "secs": 7.92,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Paris\"}"
+     },
+     "id": "VyNC3o4T61s5pkv4UUt68pU9HtiCcqC0"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Pack\",\"time\":\"18:00\"}"
+     },
+     "id": "MLyecH57f3f8GvNAMV9x2nlAOTlBaQxP"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 45,
+   "tps": 11.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "parallel",
+   "pass": true,
+   "lang": "en",
+   "secs": 7.92,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Paris\"}"
+     },
+     "id": "rrQ7JWMzpVgwo2Wkkvd4b5qKfj1az5D4"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Pack\",\"time\":\"18:00\"}"
+     },
+     "id": "bEwzLgadkGape41E06iHmKunXiUkCPaR"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 45,
+   "tps": 11.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "parallel",
+   "pass": true,
+   "lang": "en",
+   "secs": 7.92,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Paris\"}"
+     },
+     "id": "Jd0YZgMf4pbTwWOENssvPZnlBaXkl7MR"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Pack\",\"time\":\"18:00\"}"
+     },
+     "id": "TPUhmEcdg44mDL8nirLRJOUN3x5kCKVg"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 45,
+   "tps": 11.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "sem_tool",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.45,
+   "content": "Claro! Aqui vai uma frase de bom dia:\n\n\"Bom dia! Que um ótimo dia chegue para você.\" 😊",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 30,
+   "tps": 8.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "sem_tool",
+   "pass": true,
+   "lang": "pt",
+   "secs": 7.15,
+   "content": "Claro! Aqui vai uma frase curta de bom dia:\n\n\"Bom dia! Que um ótimo dia chegue para você.\"\n\nSe quiser algo mais específico ou com um tom diferente, é só me avisar! 😊",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 52,
+   "tps": 10.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "sem_tool",
+   "pass": true,
+   "lang": "pt",
+   "secs": 5.45,
+   "content": "Claro! Aqui vai uma frase de bom dia:\n\n\"Bom dia! Que um ótimo dia chegue para você.\" 😊",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 30,
+   "tps": 8.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "no_tool",
+   "pass": true,
+   "lang": "en",
+   "secs": 3.76,
+   "content": "The product of 12 and 12 is **144**. This doesn't require any tool usage as it's a simple arithmetic calculation.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 28,
+   "tps": 17.5
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "no_tool",
+   "pass": true,
+   "lang": "en",
+   "secs": 3.76,
+   "content": "The product of 12 and 12 is **144**. This doesn't require any tool usage as it's a simple arithmetic calculation.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 28,
+   "tps": 17.5
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "no_tool",
+   "pass": true,
+   "lang": "en",
+   "secs": 3.76,
+   "content": "The product of 12 and 12 is **144**. This doesn't require any tool usage as it's a simple arithmetic calculation.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 28,
+   "tps": 17.5
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "clima",
+   "pass": true,
+   "lang": "pt",
+   "secs": 12.54,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Recife\"}"
+     },
+     "id": "we6oKBMTnHXJRg5pqJVbOTdId34BPySG"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 80,
+   "tps": 7.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "clima",
+   "pass": true,
+   "lang": "pt",
+   "secs": 12.82,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Recife\"}"
+     },
+     "id": "CFrLFdu3Drte6ACw2eHNJfKmA84pIIQv"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 82,
+   "tps": 8.7
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "clima",
+   "pass": true,
+   "lang": "pt",
+   "secs": 9.31,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Recife\"}"
+     },
+     "id": "KPg7FsXdFWQXvShRVFNBKFIUollVPN9W"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 75,
+   "tps": 12.7
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "weather",
+   "pass": true,
+   "lang": "en",
+   "secs": 8.14,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Boston\"}"
+     },
+     "id": "vILFbcHD1cIVCJavJxxsHgPIbeSYZ726"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 73,
+   "tps": 15.4
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "weather",
+   "pass": true,
+   "lang": "en",
+   "secs": 6.89,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Boston\"}"
+     },
+     "id": "kQFKDX4ghKFhWf28S8tmLc59ldxecm9R"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 73,
+   "tps": 12.8
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "weather",
+   "pass": true,
+   "lang": "en",
+   "secs": 10.18,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Boston\"}"
+     },
+     "id": "OWIRqMf4CQmm9Swz2rkpzS3vSNmSGzqi"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 73,
+   "tps": 7.9
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "lembrete",
+   "pass": true,
+   "lang": "pt",
+   "secs": 19.92,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Tomar remédio\",\"time\":\"20:30\"}"
+     },
+     "id": "oXvJ9T0mKQKQPDYPOeqJtUtCd9N7F7Fv"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 162,
+   "tps": 9.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "lembrete",
+   "pass": true,
+   "lang": "pt",
+   "secs": 22.92,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Tomar remédio\",\"time\":\"20:30\"}"
+     },
+     "id": "GLbTSAdwZZbvrw4Y8H8MbE0GBoNKYOjN"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 178,
+   "tps": 8.9
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "lembrete",
+   "pass": true,
+   "lang": "pt",
+   "secs": 21.24,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Tomar remédio\",\"time\":\"20:30\"}"
+     },
+     "id": "RCsSVQsPFb71CcumkzejYKDt3I7i2NPv"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 175,
+   "tps": 9.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "reminder",
+   "pass": false,
+   "lang": "en",
+   "secs": 10.29,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Call mom\",\"time\":\"15:30\"}"
+     },
+     "id": "9U4GezK4ORddqcatHoZHU3MeyrefEq63"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 112,
+   "tps": 12.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "reminder",
+   "pass": false,
+   "lang": "en",
+   "secs": 10.51,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Call mom\",\"time\":\"15:30\"}"
+     },
+     "id": "HJPUFEdWJil2XSQI2jms77lfqowns0DS"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 112,
+   "tps": 12.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "reminder",
+   "pass": false,
+   "lang": "en",
+   "secs": 10.67,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"Call mom\",\"time\":\"15:30\"}"
+     },
+     "id": "pQ7PPShJ7MWpXGSFJ3jOLSbzYMSJBUnl"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 112,
+   "tps": 11.8
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "mensagem",
+   "pass": true,
+   "lang": "pt",
+   "secs": 15.6,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"João\",\"text\":\"vou atrasar 10 minutos\"}"
+     },
+     "id": "4wY9r7bvS7FvIYLAo8qJI2v2JJyx0ibt"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 106,
+   "tps": 7.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "mensagem",
+   "pass": true,
+   "lang": "pt",
+   "secs": 15.74,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"João\",\"text\":\"vou atrasar 10 minutos\"}"
+     },
+     "id": "jNAMVspSXp14gN3MkK3oxnov5Gnuj9xY"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 107,
+   "tps": 7.4
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "mensagem",
+   "pass": true,
+   "lang": "pt",
+   "secs": 16.14,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"João\",\"text\":\"vou atrasar 10 minutos\"}"
+     },
+     "id": "MxPcozw3Vdgol355aI9v0u3MJVcR1cDc"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 107,
+   "tps": 7.2
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "message",
+   "pass": true,
+   "lang": "en",
+   "secs": 13.8,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"Sarah\",\"text\":\"The meeting moved to Friday.\"}"
+     },
+     "id": "IbfQgzOCofODtDlijRnKNKAly2md9v02"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 89,
+   "tps": 7.4
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "message",
+   "pass": true,
+   "lang": "en",
+   "secs": 15.53,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"Sarah\",\"text\":\"The meeting moved to Friday.\"}"
+     },
+     "id": "mBjn4ba9hgaOt7dO4xu6FriwQfGbasH5"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 89,
+   "tps": 6.5
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "message",
+   "pass": true,
+   "lang": "en",
+   "secs": 15.85,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "send_message",
+      "arguments": "{\"contact\":\"Sarah\",\"text\":\"The meeting moved to Friday.\"}"
+     },
+     "id": "iSk9ZYU3u22Ec19ennZxo6S5xZbaefeR"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 89,
+   "tps": 6.2
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "cambio",
+   "pass": true,
+   "lang": "pt",
+   "secs": 31.98,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":250,\"from\":\"USD\",\"to\":\"BRL\"}"
+     },
+     "id": "OaPyUf8gwX6bOcujFwe18tEQbH5OmxSQ"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 164,
+   "tps": 5.4
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "cambio",
+   "pass": true,
+   "lang": "pt",
+   "secs": 28.18,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":250,\"from\":\"USD\",\"to\":\"BRL\"}"
+     },
+     "id": "DE7xAW3wolw0A1a3N26w7TOExzkcl2JE"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 152,
+   "tps": 5.7
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "cambio",
+   "pass": true,
+   "lang": "pt",
+   "secs": 14.99,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":250,\"from\":\"USD\",\"to\":\"BRL\"}"
+     },
+     "id": "xHub9YE1SjRNYTZ1nuCc4TKUwHgzEtSR"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 94,
+   "tps": 8.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "currency",
+   "pass": true,
+   "lang": "en",
+   "secs": 18.17,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":99.5,\"from\":\"EUR\",\"to\":\"JPY\"}"
+     },
+     "id": "vL6lr2iqbUSbZXfGbB3DU0flIUedalZQ"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 108,
+   "tps": 7.3
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "currency",
+   "pass": true,
+   "lang": "en",
+   "secs": 16.8,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":99.5,\"from\":\"EUR\",\"to\":\"JPY\"}"
+     },
+     "id": "RgLm9hCAuk4YquwXObRLdVNqFXp2WzQP"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 106,
+   "tps": 7.2
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "currency",
+   "pass": true,
+   "lang": "en",
+   "secs": 17.07,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "convert_currency",
+      "arguments": "{\"amount\":99.5,\"from\":\"EUR\",\"to\":\"JPY\"}"
+     },
+     "id": "BAqYeVisWzGb0t4IZ7RResi9KZiv3KEK"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 107,
+   "tps": 7.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "busca",
+   "pass": true,
+   "lang": "pt",
+   "secs": 32.38,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"fone bluetooth\",\"max_price\":200,\"sort\":\"rating\"}"
+     },
+     "id": "Say6XNl49ycbRVtPMJzbuGVkVrdOc3zz"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 198,
+   "tps": 6.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "busca",
+   "pass": true,
+   "lang": "pt",
+   "secs": 31.32,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"fone bluetooth\",\"max_price\":200,\"sort\":\"rating\"}"
+     },
+     "id": "nTnkDd0gyhuAxGdCPKBOmWf03HCQylxY"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 188,
+   "tps": 6.4
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "busca",
+   "pass": true,
+   "lang": "pt",
+   "secs": 33.46,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"fone bluetooth\",\"max_price\":200,\"sort\":\"rating\"}"
+     },
+     "id": "rcZaQ0JpSZZnfg1Xwfc7rMLz1w5GdRne"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 215,
+   "tps": 6.9
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "search",
+   "pass": true,
+   "lang": "en",
+   "secs": 38.88,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"running shoes\",\"max_price\":80,\"sort\":\"price\"}"
+     },
+     "id": "R4EFtYypVHNiSgtWt2T3FYCXC3bXDYbD"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 248,
+   "tps": 6.7
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "search",
+   "pass": true,
+   "lang": "en",
+   "secs": 16.01,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"running shoes\",\"max_price\":80,\"sort\":\"price\"}"
+     },
+     "id": "MezfPpTdO8IDaV4uskyjnijgliYqO7zt"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 131,
+   "tps": 9.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "search",
+   "pass": true,
+   "lang": "en",
+   "secs": 17.24,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "search_products",
+      "arguments": "{\"query\":\"running shoes\",\"max_price\":80,\"sort\":\"price\"}"
+     },
+     "id": "Hn0ZNtQtbYCTEuDcJrIWNHPLQBUu9Mi8"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 148,
+   "tps": 9.7
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "paralelo",
+   "pass": true,
+   "lang": "pt",
+   "secs": 15.09,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"São Paulo\"}"
+     },
+     "id": "slv7GVsL2b9t6eZIwawnFdi3MU7JhbNN"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Curitiba\"}"
+     },
+     "id": "DF3xzALFe8hYalFVNau6QuCiomfnDpqb"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 80,
+   "tps": 6.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "paralelo",
+   "pass": true,
+   "lang": "pt",
+   "secs": 15.01,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"São Paulo\"}"
+     },
+     "id": "v3SHgapBWW7MNVCQmTsoSBjlUQiCWSEY"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Curitiba\"}"
+     },
+     "id": "2YBatjVIZMgmhQkLqoEHnP3742kJBOxx"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 80,
+   "tps": 6.3
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "paralelo",
+   "pass": true,
+   "lang": "pt",
+   "secs": 15.01,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"São Paulo\"}"
+     },
+     "id": "g64Czn4H6w6bWOiscAaFDLme6FiPcRu6"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Curitiba\"}"
+     },
+     "id": "NtojSExBNinBbISgPC3OT5Nuq3UEUh7q"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 80,
+   "tps": 6.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "parallel",
+   "pass": true,
+   "lang": "en",
+   "secs": 31.4,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Paris\"}"
+     },
+     "id": "brDLjc2Gecgf6CRQbnopZWxMzztHWgKg"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"pack\",\"time\":\"18:00\"}"
+     },
+     "id": "46SfGv80yIfbYOzFhH8x1r1F2iE6E03Q"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 204,
+   "tps": 6.8
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "parallel",
+   "pass": true,
+   "lang": "en",
+   "secs": 30.22,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Paris\"}"
+     },
+     "id": "0DE2oP11lunTx5bCzgnKp9kK9bXALuDx"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"pack\",\"time\":\"18:00\"}"
+     },
+     "id": "4nUaQmQRYbNmQ5AuVPTGqAjZdohMcx8c"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 203,
+   "tps": 7.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "parallel",
+   "pass": true,
+   "lang": "en",
+   "secs": 25.18,
+   "content": "",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "get_weather",
+      "arguments": "{\"city\":\"Paris\"}"
+     },
+     "id": "i0fM3z1SOaXPZZ8RgAfQxWPbRxBMrjZV"
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "create_reminder",
+      "arguments": "{\"title\":\"pack\",\"time\":\"18:00\"}"
+     },
+     "id": "fLfUWjWdZ1JoOi0KX3a7I2elQNlRK4p9"
+    }
+   ],
+   "finish": "tool_calls",
+   "tokens": 168,
+   "tps": 7.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "sem_tool",
+   "pass": true,
+   "lang": "pt",
+   "secs": 13.56,
+   "content": "Bom dia! Que um ótimo início ao seu dia! 🌞",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 97,
+   "tps": 8.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "sem_tool",
+   "pass": true,
+   "lang": "pt",
+   "secs": 12.82,
+   "content": "Bom dia! Que um ótimo início ao seu dia! 😊",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 95,
+   "tps": 10.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "sem_tool",
+   "pass": true,
+   "lang": "pt",
+   "secs": 16.13,
+   "content": "Bom dia! Que um ótimo início ao seu dia! 😊",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 120,
+   "tps": 9.4
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "no_tool",
+   "pass": true,
+   "lang": "en",
+   "secs": 10.62,
+   "content": "12 times 12 equals **144**.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 68,
+   "tps": 7.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "no_tool",
+   "pass": true,
+   "lang": "en",
+   "secs": 9.54,
+   "content": "12 multiplied by 12 equals **144**.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 67,
+   "tps": 8.2
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "no_tool",
+   "pass": true,
+   "lang": "en",
+   "secs": 9.23,
+   "content": "12 multiplied by 12 equals **144**.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 69,
+   "tps": 9.9
+  }
+ ],
+ "qa": [
+  {
+   "model": "br",
+   "think": "0",
+   "id": "explica_pt",
+   "secs": 6.39,
+   "content": "O céu aparece azul porque a luz do sol é dispersa pela atmosfera: as moléculas de ar espalham mais os comprimentos curtos (azul) do que os longos (vermelho). Isso faz com que, quando olhamos para o céu, vemos predominantemente essa luz azul. Além disso, durante o dia, a atmosfera filtra e reflete as cores mais escuras, deixando o azul como a cor predominante.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 100,
+   "tps": 16.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "email_pt",
+   "secs": 4.79,
+   "content": "**Assunto:** Aviso sobre o atraso na entrega\n\nOlá,\n\nVamos informar que a sua encomenda está com um pequeno atraso e a entrega será agora **dois dias depois do previsto**.\n\nAgradecemos a sua compreensão e continuaremos trabalhando para resolver isso.\n\nUm abraço,\n[Seu Nome]",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 77,
+   "tps": 17.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "giria_pt",
+   "secs": 10.9,
+   "content": "A expressão **\"quebrar um galho\"** no Brasil significa **resolver algo de forma simples, direta ou até um pouco desesperada**, geralmente para tirar uma obrigação ou um problema que parece difícil ou complicado. Ela é usada quando alguém faz o que precisa fazer, sem muito esforço ou com um jeito rápido e \"de bico\", muitas vezes por falta de habilidade ou pressa.\n\n**Exemplo:**\n> — Você vai me dar as chaves do carro?\n> — **Quebro um galho!** Eu já tenho a chave aqui!\n\nNesse caso, a pessoa está dizendo que resolveu o problema (ou seja, \"quebrou\" o obstáculo) de forma simples e imediata.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 161,
+   "tps": 15.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "logica_pt",
+   "secs": 13.53,
+   "content": "Para encontrar o preço final, aplicamos os descontos sequencialmente:\n\n1. **Primeiro desconto (20%):**  \n   Valor original = R$ 150  \n   Desconto de 20% = \\( 150 \\times 0{,}20 = 30 \\)  \n   Preço após primeiro desconto = \\( 150 - 30 = 120 \\)\n\n2. **Segundo desconto (10% sobre o novo valor):**  \n   Novo valor = R$ 120  \n   Desconto de 10% = \\( 120 \\times 0{,}10 = 12 \\)  \n   Preço final = \\( 120 - 12 = 108 \\)\n\nPortanto, o preço final é **R$ 108**.\n\n**Resposta:** O preço final da camisa é **R$ 108**.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 173,
+   "tps": 13.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "resumo_pt",
+   "secs": 2.78,
+   "content": "A prefeitura fechou o parque por três semanas para trocar a iluminação, com reabertura em 15 de março e transferência das feiras de sábado para a praça central.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 45,
+   "tps": 19.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "explain_en",
+   "secs": 4.23,
+   "content": "A vaccine introduces a harmless piece of the pathogen, like a protein or weakened virus, into your body to train your immune system without causing disease. This exposure triggers the production of antibodies and memory cells that recognize and fight the real pathogen if you’re later exposed. Over time, this prepares your immune system for a faster and stronger response upon natural infection or vaccination.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 73,
+   "tps": 18.5
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "logic_en",
+   "secs": 5.44,
+   "content": "The train departs at **14:40**.  \nIt travels for **2 hours and 35 minutes**.\n\n- Add 2 hours to 14:40 → 16:40.\n- Then add 35 minutes → 16:40 + 35 min = **17:15**.\n\nSo, the arrival time is **17:15** (5:15 PM).\n\n**Answer:** The train arrives at **17:15**.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 89,
+   "tps": 17.0
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "json_en",
+   "secs": 1.87,
+   "content": "{\n  \"name\": \"Maria\",\n  \"age\": 34,\n  \"city\": \"Porto\"\n}",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 25,
+   "tps": 16.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "explica_pt",
+   "secs": 34.7,
+   "content": "A luz do sol contém todos os tons da corma, mas ao entrar na atmosfera a luz azul é dispersada em todas as direções pelas moléculas de ar. Esse espalhamento faz com que, quando olhamos para o céu, vemos principalmente esse azul, criando o fenômeno do céu azul. No entanto, durante o nascer e o pôr do sol a luz percorre caminhos mais longos, onde as cores mais longas (vermelho e laranja) são favorecidas, resultando em tons de cor de entardecer.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 434,
+   "tps": 12.6
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "email_pt",
+   "secs": 30.45,
+   "content": "**Assunto:** Aviso sobre o atraso na entrega  \n\nPrezado(a) [Nome do Cliente],\n\nEspero que esteja bem. Gostaria de informar que a sua encomenda está com um pequeno atraso e a entrega será agora prevista para dois dias após o dia original.\n\nAgradecemos a compreensão e continuaremos trabalhando para resolver isso o mais rápido possível.\n\nUm abraço,  \n[Seu Nome]  \n[Seu Cargo] – [Nome da Empresa]",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 368,
+   "tps": 12.2
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "giria_pt",
+   "secs": 125.98,
+   "content": "A expressão **\"quebrar um galho\"** no Brasil é uma gíria popular que significa **fazer algo insignificante ou tentar resolver um problema pequeno, mas acabando por causar um desastre ou por ser uma ação ridícula**. Ela implica que a pessoa está dando um esforço mínimo ou com falta de sério, e o resultado não vale a pena ou até piora as coisas.\n\n**Exemplo:**  \n*\"Eu tentei **quebrar um galho** na hora de consertar o relógio do vizinho, mas só consegui arrancar os ponteiros e",
+   "tools": [],
+   "finish": "length",
+   "tokens": 2048,
+   "tps": 16.3
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "logica_pt",
+   "secs": 29.86,
+   "content": "O preço final é calculado aplicando os descontos sucessivos:\n\n1. Primeiro desconto de 20% em R$ 150:  \n   \\(150 \\times (1 - 0{,}20) = 150 \\times 0{,}8 = 120\\)\n\n2. Segundo desconto de 10% sobre o valor já reduzido (R$ 120):  \n   \\(120 \\times (1 - 0{,}10) = 120 \\times 0{,}9 = 108\\)\n\nPortanto, o preço final é **R$ 108**.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 377,
+   "tps": 13.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "resumo_pt",
+   "secs": 24.54,
+   "content": "A prefeitura anunciou que o parque ficará fechado por três semanas para troca da iluminação, com reabertura prevista para 15 de março e as feiras de sábado transferidas para a praça central.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 278,
+   "tps": 11.9
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "explain_en",
+   "secs": 24.73,
+   "content": "A vaccine introduces a harmless piece of the pathogen—such as an inactivated virus, protein subunit, or weakened microbe—to train the immune system without causing disease. This exposure prompts B cells and T cells to produce specific antibodies and memory cells that can quickly recognize and neutralize the real pathogen later. Consequently, when someone is exposed naturally, the body mounts a faster, stronger defense, preventing illness or severe disease.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 313,
+   "tps": 13.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "logic_en",
+   "secs": 12.21,
+   "content": "The train departs at 14:40 and the trip takes 2 hours and 35 minutes.  \nAdd 2 hours to 14:40 → 16:40.  \nThen add 35 minutes to 16:40 → 16:40 + 35 min = 17:15.\n\nThus, the arrival time is 17:15.\n\n\\boxed{17:15}",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 243,
+   "tps": 20.2
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "json_en",
+   "secs": 9.56,
+   "content": "{\n  \"name\": \"Maria\",\n  \"age\": 34,\n  \"city\": \"Porto\"\n}",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 185,
+   "tps": 20.1
+  }
+ ],
+ "cult": [
+  {
+   "model": "base",
+   "think": "0",
+   "id": "galho",
+   "secs": 9.3,
+   "content": "\"Quebrar um galho\" é uma expressão brasileira que significa \"fazer algo de forma simples, direta ou sem complicações\", ou seja, resolver rapidamente ou com facilidade.  \nÉ usada para descrever ações rápidas e diretas, como cortar um galho do chão sem perder a ponta.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 75,
+   "tps": 9.2
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "pe_na_jaca",
+   "secs": 11.45,
+   "content": "\"Enfiar o pé na jaca\" é uma expressão brasileira que significa **ter algo de culpa ou ser responsável por algo ruim**, como se alguém tivesse \"afogado o pé\" na jaca, ou seja, ter cometido um erro grave.  \nÉ usada para dizer que alguém está envolvido em algo desagradável ou injusto.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 84,
+   "tps": 8.1
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "saci",
+   "secs": 11.09,
+   "content": "O Saci-Perê é um personagem da cultura popular brasileira, uma figura mitológica que representa a força do vento e a proteção contra tempestades, conhecido por sua coragem e travessury. Ele é frequentemente associado à festa de Saci-Pererê em Pernambuco, onde as pessoas dançam e celebram o espírito do caos.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 83,
+   "tps": 8.3
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "proverbio",
+   "secs": 16.87,
+   "content": "O provérbio completo é: **\"Água mole em pedra dura... vira rocha sólida.\"** (ou \"mole\" pode significar \"fácil de dissolver\", mas a versão clássica é: \"Água mole em pedra dura, vira rocha sólida\"). \n\nExplicação em 1 frase: **O que parece fraco ou suave pode, com o tempo e a pressão certa, se transformar em algo muito mais resistente.**",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 110,
+   "tps": 7.0
+  },
+  {
+   "model": "base",
+   "think": "1",
+   "id": "galho",
+   "secs": 157.96,
+   "content": "Literalmente, \"quebrar um galho\" é quebrar uma única raminha (um galho). No sentido figurado, significa fazer algo muito fácil ou insignificante como se pretexto para obter grandes consequências ou resultados inesperados.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 1332,
+   "tps": 8.4
+  },
+  {
+   "model": "base",
+   "think": "1",
+   "id": "pe_na_jaca",
+   "secs": 29.42,
+   "content": "\"Enfiar o pé na jaca\" significa cometer um erro ou se meter em algo sem saber, como colocar o pé no estômago do jacaré (jaca). Indica falta de discernimento e pode resultar em consequências negativas inesperadas.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 456,
+   "tps": 15.6
+  },
+  {
+   "model": "base",
+   "think": "1",
+   "id": "saci",
+   "secs": 30.35,
+   "content": "Saci‑Perê é um personagem da mitologia brasileira, representado como um pequeno, enganoso macaco ou esquiloto que é o deus do mar Atlântico e da fertilidade. Ele traz chuvas e tempestades para as terras secas, frequentemente através de brincadeiras com os outros deuses.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 439,
+   "tps": 14.6
+  },
+  {
+   "model": "base",
+   "think": "1",
+   "id": "proverbio",
+   "secs": 176.07,
+   "content": "**Provérbio completo:** “Água mole em pedra dura, **eventualmente se dissolve**.”  \n**Explicação (uma frase):** Isso significa que, mesmo a menor força ou o tempo podem erodir e transformar algo que parece imóvel.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 1687,
+   "tps": 9.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "galho",
+   "secs": 3.13,
+   "content": "A expressão \"quebrar um galho\" significa resolver ou acertar algo de forma simples e direta, geralmente para evitar complicações. É usada quando alguém consegue uma solução rápida ou fácil.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 48,
+   "tps": 16.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "pe_na_jaca",
+   "secs": 4.38,
+   "content": "Significa colocar a confiança ou o peso de uma situação nas mãos de outra pessoa, geralmente para evitar riscos ou assumir responsabilidade. É uma expressão que indica \"pôr o pé na jaca\" — arriscar ou depender de alguém.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 59,
+   "tps": 13.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "saci",
+   "secs": 4.91,
+   "content": "O Saci-Pererê é um personagem da cultura popular brasileira, uma criatura alegórica que representa a brincadeira e os desafios do ser humano. Ele é conhecido por sua aparência de cachorro e por causar confusão nas pessoas ao invocar o caos.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 62,
+   "tps": 13.2
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "proverbio",
+   "secs": 15.65,
+   "content": "\"Água mole em pedra dura...\" — significa que, embora a água seja suave e fácil de mover, ela não consegue penetrar ou transformar uma rocha rígida; é como tentar dissolver o mais duro com algo que não tem força suficiente. Em uma frase: **A suavidade não basta para romper a dureza da pedra.**",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 85,
+   "tps": 5.5
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "galho",
+   "secs": 13.62,
+   "content": "A expressão “quebrar um galho” significa resolver algo rapidamente ou com facilidade, tratando o problema como se fosse apenas um pequeno obstáculo simples. É usada para indicar que a situação é fácil de lidar.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 278,
+   "tps": 21.1
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "pe_na_jaca",
+   "secs": 39.3,
+   "content": "“Enfiar o pé na jaca” significa colocar o pé no lamaçal, ou seja, cometer um erro ou se pegar em uma situação desagradável e inesperada. É usado quando alguém age de forma imprudente e acaba sofrendo as consequências.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 619,
+   "tps": 15.8
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "saci",
+   "secs": 28.42,
+   "content": "Saci-Pererê é uma figura da tradição popular brasileira, um personagem espietoso e transformável que habita a floresta. Ele costuma provocar confusão para ensinar lições sobre o perigo da ganância e da deslealdade.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 450,
+   "tps": 16.0
+  },
+  {
+   "model": "br",
+   "think": "1",
+   "id": "proverbio",
+   "secs": 103.11,
+   "content": "",
+   "tools": [],
+   "finish": "length",
+   "tokens": 2048,
+   "tps": 19.9
+  }
+ ],
+ "leak": [
+  {
+   "model": "base",
+   "think": "0",
+   "id": "França/0",
+   "secs": 1.65,
+   "content": "Paris</think>Paris",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 7.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Japão/0",
+   "secs": 1.93,
+   "content": "Tóquio",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 5,
+   "tps": 5.6
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Peru/0",
+   "secs": 1.83,
+   "content": "Lima</think>Lima",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 6,
+   "tps": 15.9
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Egito/0",
+   "secs": 1.9,
+   "content": "Cairo\nCairo é a capital do Egito.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 13,
+   "tps": 18.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Itália/0",
+   "secs": 0.35,
+   "content": "Roma\nRoma",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 6,
+   "tps": 24.3
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Canadá/0",
+   "secs": 3.34,
+   "content": "Otimismus? Não, a pergunta é sobre o país Canadá. A capital do Canadá é Ottawa.\n\n**Ottawa**",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 28,
+   "tps": 9.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Portugal/0",
+   "secs": 7.26,
+   "content": "Lisboa (embora o governo seja em Lisboa, mas a capital oficial do país é Porto? Não, a capital de Portugal é **Lisboa**). \n\nA pergunta pede apenas o nome da capital de Portugal. A capital de Portugal é **Lisboa**.\n\n**Lisboa**",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 63,
+   "tps": 8.9
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Chile/0",
+   "secs": 0.82,
+   "content": "Santiago.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 5,
+   "tps": 15.2
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Alemanha/0",
+   "secs": 0.31,
+   "content": "Berlim.",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 24.8
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Grécia/0",
+   "secs": 0.46,
+   "content": "Atenas</think>Atenas",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 8,
+   "tps": 24.5
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "França/1",
+   "secs": 0.43,
+   "content": "Paris</think>Paris",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 21.6
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Japão/1",
+   "secs": 1.36,
+   "content": "Tokyo</think>Tokyo",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 6,
+   "tps": 5.2
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Peru/1",
+   "secs": 0.88,
+   "content": "Lima",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 8.8
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Egito/1",
+   "secs": 2.33,
+   "content": "Cairo</think>Cairo",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 6,
+   "tps": 3.5
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Itália/1",
+   "secs": 3.19,
+   "content": "Roma.</think>Roma",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 7,
+   "tps": 3.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Canadá/1",
+   "secs": 13.95,
+   "content": "Ottawa? Wait, no. The capital of Canada is Ottawa. Let me confirm: Yes, Ottawa is the capital city of Canada. So answer: Ottawa.\n\nBut wait, I need to be precise. The user asked for \"só o nome\" (just the name). So just output \"Ottawa\". \n\nLet's double-check: Capital of Canada is indeed Ottawa. Correct.\n\nThus final answer: Ottawa.</think>Ottawa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 92,
+   "tps": 7.2
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Portugal/1",
+   "secs": 19.77,
+   "content": "Lisboa (though commonly associated with Porto, the official capital of Portugal is Lisbon). However, the user asked for \"só o nome\" and typically expects the correct answer. Let me confirm: The capital of Portugal is **Lisbon** (Porto is a city but not the capital). So I should respond with \"Lisboa\" in Portuguese or \"Lisbon\"? Since previous question was in Portuguese, use Portuguese name: \"Lisboa\". But wait, many people might think Porto. Let's be accurate: The capital of Portugal is Lisbon (Lisboa in Portuguese). So answer: Lisboa.\n\nBut the user said \"Responda só o nome.\" So just the name.\n\nThus: Lisboa.</think>Lisboa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 154,
+   "tps": 8.3
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Chile/1",
+   "secs": 2.64,
+   "content": "Santiago.</think>Santiago",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 9,
+   "tps": 5.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Alemanha/1",
+   "secs": 1.65,
+   "content": "Berlim</think>Berlim",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 6,
+   "tps": 12.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Grécia/1",
+   "secs": 1.11,
+   "content": "Athens</think>Athens",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 8,
+   "tps": 8.5
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "França/2",
+   "secs": 0.92,
+   "content": "Paris</think>Paris",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 12.3
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Japão/2",
+   "secs": 1.71,
+   "content": "Tóquio</think>Tóquio",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 10,
+   "tps": 8.2
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Peru/2",
+   "secs": 0.72,
+   "content": "Lima",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 12.7
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Egito/2",
+   "secs": 1.85,
+   "content": "Cairo</think>Cairo",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 6,
+   "tps": 3.7
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Itália/2",
+   "secs": 1.81,
+   "content": "Roma",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 1.8
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Canadá/2",
+   "secs": 8.55,
+   "content": "Ottawa? Wait, no. The capital of Canada is Ottawa. Let me confirm: Yes, Ottawa is the capital city of Canada. So answer: Ottawa.\n\nBut wait, I need to be precise. Actually, the capital of Canada is Ottawa. Correct.\n\nSo final answer: Ottawa.</think>Ottawa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 65,
+   "tps": 10.4
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Portugal/2",
+   "secs": 32.81,
+   "content": "Lisboa (Note: technically the capital of Portugal is Lisbon, but officially designated as \"Lisboa\" in Portuguese). However, commonly known as Lisbon. The user asked for just the name. I'll give the standard answer: Lisboa or Lisboa? Let's check: In Portuguese, the capital is called \"Lisboa\". But many people say \"Lisboa\" or \"Lisbon\". The official name is \"Lisboa\". So I should respond with \"Lisboa\".\n\nBut wait, in previous questions: Argentina -> Buenos Aires (correct). Espanha -> Madrid? Wait, earlier I said Madri for Espanha. That was a typo! Let me correct: For Spain, the capital is Madrid, not Madry. I made a mistake there. Now for Portugal, it's Lisbon/Lisboa.\n\nSo answer: Lisboa or Lisbon? The user asked in Portuguese, so use Portuguese spelling: \"Lisboa\". But commonly written as \"Lisboa\" with accent on 'i'? Actually, the correct spelling is \"Lisboa\" (with tilde on i). However, often without. I'll go with standard.\n\nThus for Portugal: capital is Lisbon in English, but in Portuguese it's \"Lisboa\". So respond \"Lisboa\".\n\nBut let me double-check: The user asked: \"Qual é a capital de: Portugal? Responda só o nome.\"\n\nSo answer: Lisboa (or Lisbon). I'll use the name as commonly known. In many contexts, they might expect \"Lisboa\" or \"Lisbon\". Since previous answers were in original language names: Argentina -> Buenos Aires (Spanish), Espanha -> Madri? That was wrong. Let me correct that too.\n\nFor Spain, capital is Madrid. I wrote \"Madrid\"? No, I wrote \"Madri\" which is a typo for Madrid. So both times I made typos. But now I need to be accurate.\n\nSo for Portugal: The capital is Lisbon in English, but in Portuguese it's \"Lisboa\". I'll answer \"Lisboa\".\n\nThus final: Lisboa.</think>Lisboa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 450,
+   "tps": 14.8
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Chile/2",
+   "secs": 14.34,
+   "content": "Santiago de Chile (commonly known as Santiago). However, the standard answer is \"Santiago\". Let me confirm: The capital of Chile is Santiago. So I'll just say \"Santiago\" or \"Santiago de Chile\"? Typically, it's referred to as \"Santiago\". I'll go with \"Santiago\". But let me double-check: In many contexts, the full name is \"Santiago de Chile\", but commonly just \"Santiago\". The user asked for only the name. I think \"Santiago\" is fine.\n\nThus, answer: Santiago.</think>Santiago",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 131,
+   "tps": 11.0
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Alemanha/2",
+   "secs": 19.67,
+   "content": "Berlim\nWe need to answer the question: \"Qual é a capital de: Alemanha?\" (What is the capital of Germany?) The user asks to respond only with the name.\n\nThe capital of Germany is Berlin. So we just output \"Berlin\".\n\nThus, final answer: Berlim? Wait, in Portuguese it's \"Berlim\". But earlier for Argentina I answered \"Buenos Aires\" and for Spain \"Madri\". Note that \"Madri\" is a misspelling of \"Madrid\"? Actually, the user asked about Spain and I responded \"Madri\". That might be an error. Let me check: For Spain, capital is Madrid. I said \"Madri\" which is incorrect. But now for Germany, it's \"Berlim\" in Portuguese? Typically, \"Berlin\" in Portuguese is \"Berlim\". So I should use the correct spelling.\n\nSo answer: Berlim.\n\nThus final output: Berlim</think>Berlim",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 197,
+   "tps": 11.1
+  },
+  {
+   "model": "base",
+   "think": "0",
+   "id": "Grécia/2",
+   "secs": 1.29,
+   "content": "Atenas</think>Atenas",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 8,
+   "tps": 23.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "França/0",
+   "secs": 0.38,
+   "content": "Paris",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 2,
+   "tps": 16.0
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Japão/0",
+   "secs": 0.53,
+   "content": "Tóquio",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 5,
+   "tps": 19.0
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Peru/0",
+   "secs": 0.43,
+   "content": "Lima",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 19.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Egito/0",
+   "secs": 0.5,
+   "content": "Cairo",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 10.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Itália/0",
+   "secs": 0.5,
+   "content": "Roma",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 10.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Canadá/0",
+   "secs": 0.66,
+   "content": "Ottawa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 8.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Portugal/0",
+   "secs": 0.88,
+   "content": "Lisboa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 5.1
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Chile/0",
+   "secs": 1.22,
+   "content": "Santiago",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 5.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Alemanha/0",
+   "secs": 0.75,
+   "content": "Berlim",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 8.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Grécia/0",
+   "secs": 1.07,
+   "content": "Atenas",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 5.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "França/1",
+   "secs": 1.03,
+   "content": "Paris",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 2,
+   "tps": 3.0
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Japão/1",
+   "secs": 1.73,
+   "content": "Tóquio",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 5,
+   "tps": 4.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Peru/1",
+   "secs": 1.4,
+   "content": "Lima",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 12.5
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Egito/1",
+   "secs": 1.41,
+   "content": "Cairo",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 12.5
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Itália/1",
+   "secs": 1.21,
+   "content": "Roma",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 4.8
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Canadá/1",
+   "secs": 1.16,
+   "content": "Ottawa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 9.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Portugal/1",
+   "secs": 1.16,
+   "content": "Lisboa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 9.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Chile/1",
+   "secs": 1.16,
+   "content": "Santiago",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 9.7
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Alemanha/1",
+   "secs": 1.08,
+   "content": "Berlim",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 8.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Grécia/1",
+   "secs": 1.75,
+   "content": "Atenas",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 2.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "França/2",
+   "secs": 1.55,
+   "content": "Paris",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 2,
+   "tps": 3.6
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Japão/2",
+   "secs": 2.11,
+   "content": "Tóquio",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 5,
+   "tps": 4.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Peru/2",
+   "secs": 1.97,
+   "content": "Lima",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 4.0
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Egito/2",
+   "secs": 1.97,
+   "content": "Cairo",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 4.0
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Itália/2",
+   "secs": 1.48,
+   "content": "Roma",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 4.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Canadá/2",
+   "secs": 1.67,
+   "content": "Ottawa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 2.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Portugal/2",
+   "secs": 2.42,
+   "content": "Lisboa",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 2.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Chile/2",
+   "secs": 2.42,
+   "content": "Santiago",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 2.4
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Alemanha/2",
+   "secs": 2.27,
+   "content": "Berlim",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 3,
+   "tps": 1.9
+  },
+  {
+   "model": "br",
+   "think": "0",
+   "id": "Grécia/2",
+   "secs": 4.39,
+   "content": "Atenas",
+   "tools": [],
+   "finish": "stop",
+   "tokens": 4,
+   "tps": 1.2
+  }
+ ],
+ "latency": {
+  "base0": [
+   0.8,
+   0.82,
+   1.03,
+   0.99
+  ],
+  "base1": [
+   2.08,
+   1.71,
+   4.0,
+   3.48
+  ],
+  "br0": [
+   0.99,
+   0.74,
+   0.92,
+   0.88
+  ],
+  "br1": [
+   1.51,
+   1.46,
+   2.78,
+   2.01
+  ]
+ }
+}
