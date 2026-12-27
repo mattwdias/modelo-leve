@@ -13,6 +13,7 @@ a.add_argument("modelos", nargs="+", choices=list(MODELOS))
 a.add_argument("--bateria", default="novos", choices=["novos", "basica", "dificil", "portugues"])
 a.add_argument("--sem-dica", action="store_true")
 a.add_argument("--pensa", action="store_true", help="liga o raciocínio")
+a.add_argument("--temperatura", type=float, default=0.1, help="o fabricante do Spark recomenda 1.0")
 a = a.parse_args()
 lista = getattr(casos, a.bateria.upper())
 linhas = []
@@ -21,11 +22,11 @@ linhas = []
 def um(modelo, caso, semente):
     if a.bateria == "portugues":
         i, pergunta, certo = caso
-        r = chamar(modelo, [{"role": "user", "content": pergunta}], pensa=a.pensa)
+        r = chamar(modelo, [{"role": "user", "content": pergunta}], pensa=a.pensa, temperatura=a.temperatura)
         return {"modelo": modelo, "id": i, "lang": "pt", "pass": bool(re.search(certo, r["content"].strip().lower())), **r}
     i, lingua, pedido, certo = caso
     msgs = ([] if a.sem_dica else [{"role": "system", "content": casos.DICA}]) + [{"role": "user", "content": pedido}]
-    r = chamar(modelo, msgs, TOOLS, a.pensa, semente)
+    r = chamar(modelo, msgs, TOOLS, a.pensa, semente, temperatura=a.temperatura)
     return {"modelo": modelo, "id": i, "lang": lingua, "pass": check(certo, r), **r}
 
 

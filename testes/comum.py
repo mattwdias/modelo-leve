@@ -9,6 +9,7 @@ MODELOS = {
     "lfm3-br": ("fabriciocarraro_LFM3-1.7B-BR-Q4_K_M.gguf", 1.1),
     "lfm3": ("LFM3-1.7B-Q4_K_M.gguf", 1.1),
     "spark": ("Spark-X2.6-1.7B-Q4_K_M.gguf", 1.0),
+    "spark-4b": ("Spark-X2.6-4B-Q4_K_M.gguf", 1.0),
     "lfm2.5-1.2b": ("LFM2.5-1.2B-Instruct-Q4_K_M.gguf", 1.05),
     "lfm2.5-350m": ("LFM2.5-350M-Q8_0.gguf", 1.05),
 }
@@ -65,10 +66,12 @@ def norm(s):
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
 
-def chamar(modelo, mensagens, ferramentas=None, pensa=False, semente=0, max_tokens=None):
-    corpo = {"messages": mensagens, "temperature": 0.1, "top_p": 1.0, "top_k": 50, "repeat_penalty": MODELOS[modelo][1], "seed": semente,
+def chamar(modelo, mensagens, ferramentas=None, pensa=False, semente=0, max_tokens=None, temperatura=0.1):
+    corpo = {"messages": mensagens, "temperature": temperatura, "top_p": 0.95 if temperatura == 1 else 1.0, "repeat_penalty": MODELOS[modelo][1], "seed": semente,
              "max_tokens": max_tokens or (2048 if pensa else 500), "chat_template_kwargs": {"enable_thinking": pensa}}
-    if pensa and modelo == "spark":
+    if temperatura != 1:
+        corpo["top_k"] = 50
+    if pensa and modelo.startswith("spark"):
         corpo["chat_template_kwargs"]["reasoning_effort"] = "low"
     if ferramentas:
         corpo["tools"] = ferramentas

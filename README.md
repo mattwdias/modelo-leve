@@ -8,22 +8,22 @@ Qual é o melhor modelo de linguagem pequeno para rodar **no próprio aparelho**
 
 ## O que descobrimos
 
-| | **LFM3-1.7B-BR** | LFM3-1.7B | Spark-X2.6-1.7B | LFM2.5-1.2B | LFM2.5-350M |
-|---|---|---|---|---|---|
-| Arquivo | 1,1 GB (Q4) | 1,1 GB (Q4) | 1,1 GB (Q4) | 731 MB (Q4) | 379 MB (Q8) |
-| Chama a função certa | **88%** | 81% | 28% | 53% | 41% |
-| Busca na web quando não sabe | **6 de 6** | **6 de 6** | 0 de 6 | 0 de 6 | 3 de 6 |
-| Lembra nome e idade ditos antes | **sim** | **sim** | **sim** | não | não |
-| Perguntas curtas em português | **16 de 18** | 14 de 18 | 12 de 18 | 8 de 18 | 6 de 18 |
-| Tokens por segundo no M4, GPU | 67–75 | 80 | 70 | 119 | **217** |
-| Tokens por segundo no M4, só CPU | 50 | não medido | não medido | 67 | **182** |
+| | **LFM3-1.7B-BR** | LFM3-1.7B | Spark-X2.6-4B | Spark-X2.6-1.7B | LFM2.5-1.2B | LFM2.5-350M |
+|---|---|---|---|---|---|---|
+| Arquivo | 1,1 GB (Q4) | 1,1 GB (Q4) | 2,6 GB (Q4) | 1,1 GB (Q4) | 731 MB (Q4) | 379 MB (Q8) |
+| Chama a função certa | **88%** | 81% | 75% | 28% | 53% | 41% |
+| Busca na web quando não sabe | **6 de 6** | **6 de 6** | 4 de 6 | 0 de 6 | 0 de 6 | 3 de 6 |
+| Lembra nome e idade ditos antes | **sim** | **sim** | **sim** | **sim** | não | não |
+| Perguntas curtas em português | **16 de 18** | 14 de 18 | 12 de 18 | 12 de 18 | 8 de 18 | 6 de 18 |
+| Tokens por segundo no M4, GPU | 67–75 | 80 | 34 | 70 | 119 | **217** |
+| Tokens por segundo no M4, só CPU | 50 | não medido | 22 | não medido | 67 | **182** |
 
 Todos sem raciocínio e com a mesma instrução inicial nas funções. São 16 pedidos (11 em português, 5 em inglês), duas vezes cada.
 
 - **O ajuste brasileiro vale a pena.** O português sai mais natural, e o BR não deixou escapar a marca `</think>` no texto (0 de 30 respostas, contra 20 de 30 do original).
-- **Benchmark famoso não decide.** O Spark ganha do LFM3 em código e agentes, em geral com raciocínio alto e em inglês. Aqui, em português e sem raciocínio, muitas vezes só dizia que ia buscar, sem chamar a função. Usamos temperatura 0,1; o fabricante recomenda 1,0, então este não é necessariamente o melhor resultado dele.
+- **Benchmark famoso não decide.** O Spark ganha do LFM3 em código e agentes, em geral com raciocínio alto e em inglês. Aqui, com a maioria dos pedidos em português e sem raciocínio, o 1.7B muitas vezes só dizia que ia buscar, sem chamar a função. Na temperatura que o fabricante recomenda (1,0), o 1.7B foi de 28% para 38%, e o 4B ficou nos mesmos 75%.
 - **Menor que isso ainda não dá.** O de 350M é rapidíssimo, mas errou 15 + 27 e inventou fatos. O de 1.2B recusou todas as buscas, mesmo com a ferramenta na mão.
-- **Os de 4B ficaram de fora** pelo tamanho: em Q4 pedem uns 3 GB ou mais, demais para celular fraco. Não foram medidos aqui.
+- **O Spark de 4B é bem melhor que o de 1.7B, mas não passou o LFM3-BR**, mesmo com raciocínio baixo (81%). Tem a metade da velocidade e mais que o dobro da memória. O raciocínio alto não foi testado. Faz mais sentido no computador, para código e tarefas longas.
 
 ## Rodar
 
@@ -39,8 +39,8 @@ python3 testes/assistente.py lfm3-br
 Para comparar com os outros:
 
 ```bash
-./baixar.sh todos                         # 4,4 GB
-python3 testes/funcoes.py lfm3-br spark lfm2.5-1.2b
+./baixar.sh todos                         # 7 GB
+python3 testes/funcoes.py lfm3-br spark-4b lfm2.5-1.2b
 testes/velocidade.sh
 ```
 
@@ -72,6 +72,8 @@ Estimativa pela memória medida no Mac, **sem teste em celular**:
 | 6 GB ou mais | LFM3-1.7B-BR com folga |
 | 4 GB | LFM3-1.7B-BR com `--no-repack`, apertado |
 | 3 GB ou menos | nenhum destes atende bem: melhor um servidor |
+
+O Spark-X2.6-4B usou 2,9 GB na CPU com `--no-repack` (5,3 GB sem). Nem uma versão mais leve resolve em celular: veja [Spark 4B mais leve](docs/MEDIDAS.md#spark-4b-mais-leve).
 
 ## Motores
 
